@@ -6202,6 +6202,21 @@
                 "Url": "https://muziekcafehelmond.nl/agenda"
             },
             {
+                "Date": "2027-01-23",
+                "Title": "Peacock Party",
+                "Venue": "Muziekcafé",
+                "Genres": [
+                    "grindcore",
+                    "death metal"
+                ],
+                "Bands": [
+                    "Klont!!",
+                    "Bullshit Generator",
+                    "Colostomy"
+                ],
+                "Url": "https://muziekcafehelmond.nl/agenda"
+            },
+            {
                 "Date": "2027-02-13",
                 "Venue": "Cacaofabriek",
                 "Genres": [
