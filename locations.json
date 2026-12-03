@@ -2616,6 +2616,19 @@
                 "Url": "https://botanique.be/nl/concert/kadavar-scott-hepple-and-sun-band-2026"
             },
             {
+                "Date": "2026-12-06",
+                "Venue": "Magasin 4",
+                "Genres": [
+                    "black metal",
+                    "post-metal"
+                ],
+                "Bands": [
+                    "Portrayal Of Guilt",
+                    "Crouch"
+                ],
+                "Url": "https://www.magasin4.be/concerts/51936/2026-12-06/"
+            },
+            {
                 "Date": "2026-12-10",
                 "Title": "Channel Zero (afscheid)",
                 "Venue": "Ancienne Belgique",
