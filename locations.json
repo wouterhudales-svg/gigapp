@@ -3255,19 +3255,6 @@
                 "Url": "https://www.paard.nl/event/state-power/"
             },
             {
-                "Date": "2027-01-02",
-                "Venue": "Musicon",
-                "Genres": [
-                    "death metal"
-                ],
-                "Bands": [
-                    "Caedere",
-                    "Human Vivisection",
-                    "Dekathexis"
-                ],
-                "Url": "https://musicon.nl/event/caedere-human-vivisection-dekathexis/"
-            },
-            {
                 "Date": "2027-01-06",
                 "Venue": "Musicon",
                 "Genres": [
@@ -3295,6 +3282,20 @@
                     "My Potential Suicide"
                 ],
                 "Url": "https://musicon.nl/event/new-year-punkshow-honey-blonde-neuroot-tineke-de-jeugd-my-potential-suicide/"
+            },
+            {
+                "Date": "2027-01-15",
+                "Title": "Splatter Gore",
+                "Venue": "Musicon",
+                "Genres": [
+                    "grindcore"
+                ],
+                "Bands": [
+                    "Rectum Stretchers",
+                    "Perianal Abscess",
+                    "Hemovorectomy"
+                ],
+                "Url": "https://musicon.nl/event/splatter-gore-rectum-stretchers-perianal-abscess-hemovorectomy/"
             },
             {
                 "Date": "2027-01-24",
@@ -10784,6 +10785,20 @@
                 ],
                 "Bands": [],
                 "Url": "https://ekko.nl/event/echoes-from-the-dungeon-fest-iii-2/"
+            },
+            {
+                "Date": "2027-03-21",
+                "Venue": "dB's Studio",
+                "Genres": [
+                    "death metal",
+                    "black metal",
+                    "doom metal"
+                ],
+                "Bands": [
+                    "Malthusian",
+                    "Coscradh"
+                ],
+                "Url": "https://dbstudio.nl/event/malthusian-relapse-ir-coscradh-20-buck-spin-ir/"
             },
             {
                 "Date": "2027-04-02",
