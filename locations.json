@@ -10706,6 +10706,18 @@
             },
             {
                 "Date": "2027-02-06",
+                "Title": "Melrose Avenue (extra middagshow)",
+                "Venue": "Tivoli Vredenburg",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Melrose Avenue"
+                ],
+                "Url": "https://www.tivolivredenburg.nl/agenda/56590004/melrose-avenue-extra-middagshow-06-02-2027"
+            },
+            {
+                "Date": "2027-02-06",
                 "Venue": "Tivoli Vredenburg",
                 "Genres": [
                     "metalcore"
