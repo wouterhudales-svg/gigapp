@@ -1,34 +1,6 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "releases": [
-  {
-   "id": "seers-fire-fates-of-gielinor",
-   "band": "Seer's Fire",
-   "title": "Fates of Gielinor",
-   "type": "album",
-   "date": "2026-12-04",
-   "date_text": "4 dec 2026",
-   "status": "upcoming",
-   "genre": "Atmosferische / epische black metal",
-   "label": "Chronos Defied",
-   "note": "Tweede album, acht nummers over de wereld van RuneScape; vinyl via Poisonous Sorcery.",
-   "source_url": "https://chronosdefied.bandcamp.com/album/fates-of-gielinor",
-   "cover_url": "https://f4.bcbits.com/img/a4072981539_10.jpg"
-  },
-  {
-   "id": "state-chaos-the-reckoning",
-   "band": "State:Chaos",
-   "title": "The Reckoning",
-   "type": "album",
-   "date": "2026-12-04",
-   "date_text": "4 dec 2026",
-   "status": "upcoming",
-   "genre": "Melodische death / thrash metal",
-   "label": "Eigen beheer",
-   "note": "Tweede album; leden sluiten aan bij God Dethroned-samenwerking. Exacte datum volgens MetalBite en Metal Collision; de bandsite noemt 2026.",
-   "source_url": "https://metalbite.com/album/63913/statechaos-the-reckoning",
-   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/State-Chaos.jpg"
-  },
   {
    "id": "burial-remains-sacramental",
    "band": "Burial Remains",
@@ -53,7 +25,7 @@
    "status": "upcoming",
    "genre": "Black metal",
    "label": "Void Wanderer Productions",
-   "note": "Debuutalbum, negen nummers; tweede single 'Duivelswicht' is uit.",
+   "note": "Debuutalbum, negen nummers; titelsingle 'Waar Alle Hoop Verzuipt' is op 3 dec uitgekomen.",
    "source_url": "https://voidwandererproductions.bandcamp.com/album/waar-alle-hoop-verzuipt",
    "cover_url": "https://f4.bcbits.com/img/a3026070565_5.jpg"
   },
@@ -80,7 +52,7 @@
    "status": "upcoming",
    "genre": "Black metal / punk",
    "label": "Swarte Yssel Records",
-   "note": "Tweede EP van het Zwolse duo; zes nummers.",
+   "note": "Tweede EP van het Zwolse duo; zes nummers; tweede single 'Tunnelboor' is op 4 dec uitgekomen.",
    "source_url": "https://kronosmortusnews.com/2026/11/15/weerzin-zwijnenbestijger-new-ep-single-2026/",
    "cover_url": "https://f4.bcbits.com/img/a4001040120_10.jpg"
   },
@@ -243,6 +215,60 @@
    "source_url": "https://www.metalsymphony.com/arjen-lucassen-interview-2026/"
   },
   {
+   "id": "seers-fire-fates-of-gielinor",
+   "band": "Seer's Fire",
+   "title": "Fates of Gielinor",
+   "type": "album",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Atmosferische / epische black metal",
+   "label": "Chronos Defied",
+   "note": "Tweede album, acht nummers over de wereld van RuneScape; vinyl via Poisonous Sorcery.",
+   "source_url": "https://chronosdefied.bandcamp.com/album/fates-of-gielinor",
+   "cover_url": "https://f4.bcbits.com/img/a4072981539_10.jpg"
+  },
+  {
+   "id": "state-chaos-the-reckoning",
+   "band": "State:Chaos",
+   "title": "The Reckoning",
+   "type": "album",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Melodische death / thrash metal",
+   "label": "Eigen beheer",
+   "note": "Tweede album; leden sluiten aan bij God Dethroned-samenwerking. Exacte datum volgens MetalBite en Metal Collision; de bandsite noemt 2026.",
+   "source_url": "https://metalbite.com/album/63913/statechaos-the-reckoning",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/State-Chaos.jpg"
+  },
+  {
+   "id": "2destroy-the-weight-of-desolation",
+   "band": "2Destroy",
+   "title": "The Weight of Desolation",
+   "type": "album",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Metal",
+   "label": null,
+   "note": "Debuutalbum van de Zwolse band; releaseshow op 4 dec in Hedon, Zwolle.",
+   "source_url": "https://www.2destroy.com/event/album-releaseshow-the-weight-of-desolation/"
+  },
+  {
+   "id": "charlotte-wessels-the-obsession-weeping-madonna",
+   "band": "Charlotte Wessels (The Obsession)",
+   "title": "Weeping Madonna",
+   "type": "single",
+   "date": "2026-12-03",
+   "date_text": "3 dec 2026",
+   "status": "released",
+   "genre": "Symfonische / alternatieve metal",
+   "label": "Napalm Records",
+   "note": "Tweede single van 'Mute Swan Empire' (album 5 feb 2027).",
+   "source_url": "https://litehouse.media/2026/12/03/charlotte-wessels-the-obsession-releases-second-single-weeping-madonna-video/"
+  },
+  {
    "id": "narcolepsy-rise",
    "band": "Narcolepsy",
    "title": "Rise",
@@ -298,7 +324,8 @@
    "label": "FDA Records",
    "note": "Debuutalbum, tien nummers; opgenomen in Valburg.",
    "source_url": "https://fda-records.com/en/eeuwig-nl-older-than-fire-and-prayer-cd-27-11-26.html",
-   "cover_url": "https://f4.bcbits.com/img/a3874828659_10.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a3874828659_10.jpg",
+   "spotify_url": "https://open.spotify.com/track/1xTQEqT7c7nMUF5DJUJ2k9"
   },
   {
    "id": "floor-jansen-reversed-polarity",
@@ -435,6 +462,19 @@
    "spotify_url": "https://open.spotify.com/track/0htGAbPs2GCbRu0UEKrTNF"
   },
   {
+   "id": "vidarr-death-by-a-thousand-cuts",
+   "band": "Vidarr",
+   "title": "Death By A Thousand Cuts",
+   "type": "single",
+   "date": "2026-11-25",
+   "date_text": "25 nov 2026",
+   "status": "released",
+   "genre": "Metal",
+   "label": null,
+   "note": "Tweede single van dit jaar, over Lingchi.",
+   "source_url": "https://metalfrom.nl/blog/news/releaseradarweek47482026"
+  },
+  {
    "id": "black-pegasus-noctis-monstrum",
    "band": "Black Pegasus",
    "title": "Noctis Monstrum",
@@ -446,7 +486,8 @@
    "label": null,
    "note": "Vijfde album, acht nummers. Bandcamp vermeldt Nederland; Rockportaal schrijft dat de band inmiddels ook vanuit de VS opereert. Sommige winkels noemen 15 nov, Bandcamp 20 nov.",
    "source_url": "https://black0pegasus.bandcamp.com/album/noctis-monstrum",
-   "cover_url": "https://f4.bcbits.com/img/a0103157668_10.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a0103157668_10.jpg",
+   "spotify_url": "https://open.spotify.com/album/7dS8kirzGvSb4dHBWfZ5r1"
   },
   {
    "id": "within-temptation-through-fire-ashes-feat-s10",
@@ -729,21 +770,6 @@
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek452026",
    "cover_url": "https://f4.bcbits.com/img/a2083411472_10.jpg",
    "spotify_url": "https://open.spotify.com/album/6PTFptNIJECQ1V9Nq8k4fp"
-  },
-  {
-   "id": "acid-attack-wolfsbane",
-   "band": "Acid Attack",
-   "title": "Wolfsbane",
-   "type": "single",
-   "date": "2026-11-02",
-   "date_text": "2 nov 2026",
-   "status": "released",
-   "genre": "Heavy metal",
-   "label": "Eigen beheer",
-   "note": "Leadsingle van de EP 'Aftermath' (18 dec). Band uit Gouda.",
-   "source_url": "https://metalfrom.nl/blog/news/releaseradarweek452026",
-   "cover_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020c5f5bbb05e81d0bc2a156d4",
-   "spotify_url": "https://open.spotify.com/track/1rUOFomWEoHKUWj7W93Key"
   }
  ]
 }
