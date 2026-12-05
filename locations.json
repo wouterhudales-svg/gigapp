@@ -173,17 +173,6 @@
         "Longitude": "4.752",
         "Gigs": [
             {
-                "Date": "2026-12-02",
-                "Venue": "Victorie",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Steve 'n' Seagulls"
-                ],
-                "Url": "https://www.podiumvictorie.nl/programma/steve-n-seagulls/"
-            },
-            {
                 "Date": "2027-02-18",
                 "Title": "Fleddy Melculy",
                 "Venue": "Victorie",
@@ -542,21 +531,6 @@
                     "Neckbreakker"
                 ],
                 "Url": "https://gashouder.nl/programma/avatar/"
-            },
-            {
-                "Date": "2026-12-04",
-                "Title": "Black Sabbath tribute",
-                "Venue": "The Cave",
-                "Genres": [
-                    "heavy metal",
-                    "doom metal"
-                ],
-                "Bands": [
-                    "Sack Blabbath",
-                    "Nomansland"
-                ],
-                "Url": "https://www.thecaveamsterdam.nl/events/20261113",
-                "Tribute": true
             },
             {
                 "Date": "2026-12-09",
@@ -1052,35 +1026,6 @@
         "Latitude": "51.2213",
         "Longitude": "4.4051",
         "Gigs": [
-            {
-                "Date": "2026-12-03",
-                "Venue": "Trix",
-                "Genres": [
-                    "metalcore",
-                    "hardcore punk"
-                ],
-                "Bands": [
-                    "Cabal",
-                    "Employed To Serve",
-                    "Cold Culture"
-                ],
-                "Url": "https://www.trixonline.be/nl/event/cabal-employed-to-serve-1"
-            },
-            {
-                "Date": "2026-12-03",
-                "Venue": "Trix",
-                "Genres": [
-                    "stoner metal",
-                    "doom metal",
-                    "sludge metal"
-                ],
-                "Bands": [
-                    "Green Lung",
-                    "High on Fire",
-                    "Gnome"
-                ],
-                "Url": "https://www.trixonline.be/nl/event/green-lung"
-            },
             {
                 "Date": "2026-12-05",
                 "Venue": "Lotto Arena",
@@ -1767,21 +1712,6 @@
                 "Url": "https://www.musisenstadstheater.nl/nl/agenda/uriah-heep/10126"
             },
             {
-                "Date": "2026-12-04",
-                "Title": "Godfest",
-                "Venue": "Willemeen",
-                "Genres": [
-                    "stoner metal",
-                    "doom metal"
-                ],
-                "Bands": [
-                    "Grote Geelstaart",
-                    "Temple Fang",
-                    "Geishas Of Doom"
-                ],
-                "Url": "https://www.willemeen.nl/programma/godfest-met-grote-geelstaart-temple-fang-geishas-of-doom/"
-            },
-            {
                 "Date": "2026-12-09",
                 "Venue": "Luxor Live",
                 "Genres": [
@@ -2288,47 +2218,6 @@
         "Longitude": "4.7683",
         "Gigs": [
             {
-                "Date": "2026-12-04",
-                "Venue": "Mezz",
-                "Genres": [
-                    "grindcore",
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Pene Corrida"
-                ],
-                "Url": "https://www.mezz.nl/programma/pene-corrida-3/"
-            },
-            {
-                "Date": "2026-12-04",
-                "Title": "Metal BC presents",
-                "Venue": "Phoenix",
-                "Genres": [
-                    "groove metal",
-                    "metalcore"
-                ],
-                "Bands": [
-                    "Selfmachine",
-                    "At First",
-                    "A Necessary Evil",
-                    "Mr. Black"
-                ],
-                "Url": "https://poppodiumphoenix.nl/event/metal-bc-presents-at-first-selfmachine-a-necessary-evil-mr-black/"
-            },
-            {
-                "Date": "2026-12-04",
-                "Title": "MMM: Midnight Tango + Mickey Lyxx",
-                "Venue": "Sound Dog",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Midnight Tango",
-                    "Mickey Lyxx"
-                ],
-                "Url": "https://sounddogbreda.nl/#mmm-midnight-tango--mickey-lyxx"
-            },
-            {
                 "Date": "2026-12-05",
                 "Title": "Satanklaas",
                 "Venue": "Phoenix",
@@ -2672,30 +2561,6 @@
                     "Sleep Theory"
                 ],
                 "Url": "https://ing.arena.brussels/nl/show/papa-roach/"
-            },
-            {
-                "Date": "2026-12-03",
-                "Venue": "Botanique",
-                "Genres": [
-                    "avant-garde metal",
-                    "death metal"
-                ],
-                "Bands": [
-                    "Imperial Triumphant",
-                    "Knoll"
-                ],
-                "Url": "https://botanique.be/nl/concert/imperial-triumphant-knoll-2026"
-            },
-            {
-                "Date": "2026-12-04",
-                "Venue": "Ancienne Belgique",
-                "Genres": [
-                    "stoner metal"
-                ],
-                "Bands": [
-                    "SLIFT"
-                ],
-                "Url": "https://www.abconcerts.be/nl/agenda/slift/a10Qw00000EvtULIAZ"
             },
             {
                 "Date": "2026-12-05",
@@ -3269,33 +3134,6 @@
         "Longitude": "4.3007",
         "Gigs": [
             {
-                "Date": "2026-12-02",
-                "Title": "Girlpower On Stage",
-                "Venue": "Musicon",
-                "Genres": [
-                    "progressive metal"
-                ],
-                "Bands": [
-                    "Abstracted Mind",
-                    "Between The Rats & Snakes"
-                ],
-                "Url": "https://musicon.nl/event/girlpower-on-stage-abstracted-mind-between-rats-snakes/"
-            },
-            {
-                "Date": "2026-12-04",
-                "Title": "Oud Ijzer",
-                "Venue": "Musicon",
-                "Genres": [
-                    "metalcore"
-                ],
-                "Bands": [
-                    "A Knight Under Maria's Altar",
-                    "To No Avail",
-                    "Digigore"
-                ],
-                "Url": "https://musicon.nl/event/oud-ijzer-a-knight-under-marias-altar-to-no-avail-digigore/"
-            },
-            {
                 "Date": "2026-12-05",
                 "Title": "Haagse Popweek Metal Night",
                 "Venue": "Paard",
@@ -3389,6 +3227,19 @@
                     "My Potential Suicide"
                 ],
                 "Url": "https://musicon.nl/event/new-year-punkshow-honey-blonde-neuroot-tineke-de-jeugd-my-potential-suicide/"
+            },
+            {
+                "Date": "2027-01-09",
+                "Title": "Paardcafé",
+                "Venue": "Paard",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Old Man's Riot",
+                    "Bayline"
+                ],
+                "Url": "https://www.paard.nl/event/paardcafe-old-mans-riot-bayline/"
             },
             {
                 "Date": "2027-01-15",
@@ -3779,17 +3630,6 @@
         "Longitude": "6.1628",
         "Gigs": [
             {
-                "Date": "2026-12-04",
-                "Venue": "Burger Weeshuis",
-                "Genres": [
-                    "folk metal"
-                ],
-                "Bands": [
-                    "The Scratch"
-                ],
-                "Url": "https://www.burgerweeshuis.nl/events/the-scratch"
-            },
-            {
                 "Date": "2026-12-11",
                 "Venue": "Burger Weeshuis",
                 "Genres": [
@@ -3896,24 +3736,6 @@
         "Latitude": "51.8133",
         "Longitude": "4.6908",
         "Gigs": [
-            {
-                "Date": "2026-12-04",
-                "Title": "Nochenegra Fest",
-                "Venue": "Popcentrale",
-                "Genres": [
-                    "groove metal",
-                    "black metal",
-                    "death metal",
-                    "thrash metal"
-                ],
-                "Bands": [
-                    "LUCIVS",
-                    "Resest",
-                    "Von Mollestein",
-                    "Hakselaer"
-                ],
-                "Url": "https://www.popcentrale.nl/event/nochenegra-fest/"
-            },
             {
                 "Date": "2026-12-10",
                 "Venue": "Bibelot",
@@ -4138,35 +3960,6 @@
         "Latitude": "53.118",
         "Longitude": "6.1017",
         "Gigs": [
-            {
-                "Date": "2026-12-03",
-                "Title": "John Corabi & Friends",
-                "Venue": "Iduna",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "John Corabi",
-                    "Matty James Cassidy",
-                    "The Real Villains"
-                ],
-                "Url": "https://iduna.nl/agenda/john-corabi-friends-matty-james-cassidy-the-real-villains/"
-            },
-            {
-                "Date": "2026-12-04",
-                "Venue": "Iduna",
-                "Genres": [
-                    "folk metal",
-                    "power metal"
-                ],
-                "Bands": [
-                    "Týr",
-                    "Twilight Force",
-                    "Dragonland",
-                    "Vanaheim"
-                ],
-                "Url": "https://iduna.nl/agenda/tyr-twilight-force-dragonland-vanaheim/"
-            },
             {
                 "Date": "2026-12-09",
                 "Venue": "Iduna",
@@ -4396,29 +4189,6 @@
         "Latitude": "51.4416",
         "Longitude": "5.4697",
         "Gigs": [
-            {
-                "Date": "2026-12-03",
-                "Venue": "Dynamo",
-                "Genres": [
-                    "hardcore punk"
-                ],
-                "Bands": [
-                    "State Power"
-                ],
-                "Url": "https://www.dynamo-eindhoven.nl/evenement/state-power/"
-            },
-            {
-                "Date": "2026-12-04",
-                "Venue": "The Jack",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Lord Sabbath"
-                ],
-                "Url": "https://www.cafethejack.nl/tickets",
-                "Tribute": true
-            },
             {
                 "Date": "2026-12-05",
                 "Title": "Tribute Factory",
@@ -5050,25 +4820,6 @@
                     "Burning",
                     "No Sentence"
                 ]
-            },
-            {
-                "Date": "2026-11-28",
-                "Title": "Metal Before Christmas 2026",
-                "Venue": "De Deele",
-                "Genres": [
-                    "thrash metal",
-                    "death metal",
-                    "heavy metal",
-                    "groove metal"
-                ],
-                "Bands": [
-                    "Atrophy",
-                    "Procreation",
-                    "Angelic Forces",
-                    "Jurassic Park",
-                    "Confess"
-                ],
-                "Url": "https://poppodiumemmen.nl/all-events/?event=3823"
             },
             {
                 "Date": "2027-02-21",
@@ -5745,20 +5496,6 @@
                 "Url": "https://www.facebook.com/events/skatepark-haarlem-minckelersweg-30/play-it-loud-fest-presents-concrete-chaos-skatepark-haarlem/1322602256636740/"
             },
             {
-                "Date": "2026-12-02",
-                "Venue": "Patronaat",
-                "Genres": [
-                    "hardcore punk"
-                ],
-                "Bands": [
-                    "Terror",
-                    "Bane",
-                    "Start Today",
-                    "Peace Of Mind"
-                ],
-                "Url": "https://patronaat.nl/event/terror-02-12-26/"
-            },
-            {
                 "Date": "2026-12-12",
                 "Title": "No Tomorrow",
                 "Venue": "De Volharding",
@@ -6293,22 +6030,6 @@
         "Longitude": "5.6570",
         "Gigs": [
             {
-                "Date": "2026-10-31",
-                "Title": "Halloween Just Got Scarier",
-                "Venue": "Muziekcafé",
-                "Genres": [
-                    "black metal",
-                    "death metal"
-                ],
-                "Bands": [
-                    "Funeraria",
-                    "Veenlijk",
-                    "Gogmagore",
-                    "Anapoda"
-                ],
-                "Url": "https://muziekcafehelmond.nl/agenda"
-            },
-            {
                 "Date": "2026-12-19",
                 "Title": "A Cold Night of Death",
                 "Venue": "Muziekcafé",
@@ -6515,20 +6236,6 @@
         "Longitude": "5.1669",
         "Gigs": [
             {
-                "Date": "2026-12-04",
-                "Title": "Metalcafe Live",
-                "Venue": "Vorstin",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Another Now",
-                    "Artificial",
-                    "Ann My Dice"
-                ],
-                "Url": "https://vorstin.nl/agenda/metalcafe-live-04-12-2026/"
-            },
-            {
                 "Date": "2027-04-10",
                 "Venue": "Vorstin",
                 "Genres": [
@@ -6657,18 +6364,6 @@
                     "Massive Assault"
                 ],
                 "Url": "https://www.cafedelijst.nl/overruledenmassiveassault.php"
-            },
-            {
-                "Date": "2026-12-04",
-                "Venue": "Het Podium",
-                "Genres": [
-                    "thrash metal"
-                ],
-                "Bands": [
-                    "The Metallicas"
-                ],
-                "Url": "https://hetpodium.nl/agenda/the-metallicas-metallica-tribute/",
-                "Tribute": true
             },
             {
                 "Date": "2026-12-12",
@@ -8024,18 +7719,6 @@
         "Longitude": "5.4222",
         "Gigs": [
             {
-                "Date": "2026-10-31",
-                "Venue": "Metal Church",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Vengeance",
-                    "Sin City Rebels"
-                ],
-                "Url": "https://www.shoottothrillagency.com/agenda"
-            },
-            {
                 "Date": "2026-12-12",
                 "Venue": "Metal Church",
                 "Genres": [
@@ -8135,22 +7818,6 @@
         "Latitude": "50.4674",
         "Longitude": "4.8720",
         "Gigs": [
-            {
-                "Date": "2026-12-04",
-                "Title": "Black Khaos Assault",
-                "Venue": "Belvédère",
-                "Genres": [
-                    "death metal",
-                    "black metal"
-                ],
-                "Bands": [
-                    "Morbid",
-                    "Slaughter Messiah",
-                    "Malefyr",
-                    "Shewolff"
-                ],
-                "Url": "https://www.belvedere-namur.be/agenda/black-khaos-assault-4"
-            },
             {
                 "Date": "2027-02-12",
                 "Venue": "Belvédère",
@@ -9098,6 +8765,21 @@
                 "Url": "https://baroeg.nl/productie/uuhai-blossom-cult-muhurta/"
             },
             {
+                "Date": "2027-04-12",
+                "Venue": "Baroeg",
+                "Genres": [
+                    "gothic metal",
+                    "industrial metal"
+                ],
+                "Bands": [
+                    "Gothminister",
+                    "King Satan",
+                    "Elyose",
+                    "Division:Dark"
+                ],
+                "Url": "https://baroeg.nl/productie/gothminister/"
+            },
+            {
                 "Date": "2027-04-24",
                 "Venue": "Ahoy",
                 "Genres": [
@@ -9536,33 +9218,6 @@
         "Latitude": "51.5555",
         "Longitude": "5.0913",
         "Gigs": [
-            {
-                "Date": "2026-12-03",
-                "Venue": "Hall Of Fame",
-                "Genres": [
-                    "black metal",
-                    "thrash metal"
-                ],
-                "Bands": [
-                    "Morbid",
-                    "Messor Falce",
-                    "Hellevorst"
-                ],
-                "Url": "https://hall-fame.nl/programma/morbid-111636997/"
-            },
-            {
-                "Date": "2026-12-04",
-                "Venue": "Little Devil",
-                "Genres": [
-                    "symphonic metal",
-                    "death metal"
-                ],
-                "Bands": [
-                    "Dark Oath",
-                    "Black Powder Parlay"
-                ],
-                "Url": "https://www.013.nl/programma/159067/dark-oath"
-            },
             {
                 "Date": "2026-12-05",
                 "Venue": "Hall Of Fame",
@@ -10435,18 +10090,6 @@
         "Longitude": "5.1214",
         "Gigs": [
             {
-                "Date": "2026-12-03",
-                "Venue": "dB's Studio",
-                "Genres": [
-                    "black metal"
-                ],
-                "Bands": [
-                    "A Forest Of Stars",
-                    "Nemorous"
-                ],
-                "Url": "https://dbstudio.nl/event/a-forest-of-stars-uk-nemorous-uk/"
-            },
-            {
                 "Date": "2026-12-05",
                 "Title": "Versterker #5 Doom Night",
                 "Venue": "De Nijverheid",
@@ -11317,18 +10960,6 @@
         "Longitude": "5.7047",
         "Gigs": [
             {
-                "Date": "2026-12-04",
-                "Venue": "Bosuil",
-                "Genres": [
-                    "industrial metal"
-                ],
-                "Bands": [
-                    "Stahlzeit"
-                ],
-                "Url": "https://www.debosuil.nl/programma/stahlzeit-vr-2026/",
-                "Tribute": true
-            },
-            {
                 "Date": "2026-12-05",
                 "Venue": "Bosuil",
                 "Genres": [
@@ -11724,18 +11355,6 @@
         "Longitude": "4.4941",
         "Gigs": [
             {
-                "Date": "2026-12-03",
-                "Venue": "Boerderij",
-                "Genres": [
-                    "progressive metal"
-                ],
-                "Bands": [
-                    "The Mike Keneally Report",
-                    "Dave Cureton"
-                ],
-                "Url": "https://poppodiumboerderij.nl/programma/themikekeneallyreport-davecureton/"
-            },
-            {
                 "Date": "2027-01-15",
                 "Venue": "Boerderij",
                 "Genres": [
@@ -11861,33 +11480,6 @@
                     "Jurassic Park"
                 ],
                 "Url": "https://www.jacksmusicbar.nl/"
-            },
-            {
-                "Date": "2026-12-03",
-                "Venue": "Hedon",
-                "Genres": [
-                    "metalcore",
-                    "deathcore"
-                ],
-                "Bands": [
-                    "Sugar Spine",
-                    "Braces",
-                    "Between Cities"
-                ],
-                "Url": "https://www.hedon-zwolle.nl/voorstelling/33015/sugar-spine/"
-            },
-            {
-                "Date": "2026-12-04",
-                "Title": "Hedon Beurs 2026 Eindshow",
-                "Venue": "Hedon",
-                "Genres": [
-                    "black metal"
-                ],
-                "Bands": [
-                    "2Destroy",
-                    "Drôvich"
-                ],
-                "Url": "https://www.hedon-zwolle.nl/voorstelling/33087/2destroy/"
             },
             {
                 "Date": "2027-01-09",
