@@ -58,6 +58,32 @@
                 "Url": "https://www.willem-twee.nl/alle-activiteiten/modder"
             },
             {
+                "Date": "2027-02-25",
+                "Venue": "Willem Twee",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Baphy",
+                    "Midsummer Blaze"
+                ],
+                "Url": "https://www.willem-twee.nl/alle-activiteiten/baphy"
+            },
+            {
+                "Date": "2027-03-14",
+                "Title": "Allied Forces Reünie",
+                "Venue": "Willem Twee",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Allied Forces",
+                    "Martyr",
+                    "Picture"
+                ],
+                "Url": "https://www.willem-twee.nl/alle-activiteiten/allied-forces-reunie"
+            },
+            {
                 "Date": "2027-05-14",
                 "Title": "Gavran",
                 "Venue": "Willem Twee",
@@ -1794,6 +1820,21 @@
                 "Url": "https://www.willemeen.nl/programma/gathering-bizarro-met-paindemonium-on-all-fours-be-von-mollestein-skumratzz/"
             },
             {
+                "Date": "2027-02-03",
+                "Title": "W1-café",
+                "Venue": "Willemeen",
+                "Genres": [
+                    "metalcore",
+                    "deathcore"
+                ],
+                "Bands": [
+                    "Sledeon",
+                    "Ohrima",
+                    "Spork"
+                ],
+                "Url": "https://www.willemeen.nl/programma/w1-cafe-sledeon-ohrima-spork/"
+            },
+            {
                 "Date": "2027-02-06",
                 "Title": "Metal Inferno Arnhem",
                 "Venue": "Willemeen",
@@ -1857,6 +1898,18 @@
                     "Krime"
                 ],
                 "Url": "https://www.willemeen.nl/programma/cornered-megalomaniacs-burning-kross-krime-dj-de-dikke-uil/"
+            },
+            {
+                "Date": "2027-02-23",
+                "Venue": "Luxor Live",
+                "Genres": [
+                    "heavy metal",
+                    "progressive metal"
+                ],
+                "Bands": [
+                    "Geoff Tate"
+                ],
+                "Url": "https://www.luxorlive.nl/agenda/geoff-tate"
             },
             {
                 "Date": "2027-02-27",
@@ -2085,6 +2138,22 @@
         "Latitude": "51.4949",
         "Longitude": "4.2911",
         "Gigs": [
+            {
+                "Date": "2027-01-22",
+                "Title": "Bands van Eigen Bodem",
+                "Venue": "Gebouw T",
+                "Genres": [
+                    "heavy metal",
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "D'r Neffe",
+                    "Dodentocht",
+                    "De Stoeptegels",
+                    "Breakspace"
+                ],
+                "Url": "https://gebouw-t.nl/agenda/bands-van-eigen-bodem/"
+            },
             {
                 "Date": "2027-03-12",
                 "Title": "Temple of Rock",
@@ -2403,6 +2472,17 @@
                 "Url": "https://www.mezz.nl/programma/peter-pan-speedrock/"
             },
             {
+                "Date": "2027-03-08",
+                "Venue": "Sound Dog",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Phantom"
+                ],
+                "Url": "https://sounddogbreda.nl/#mmm-phantom--support"
+            },
+            {
                 "Date": "2027-03-12",
                 "Venue": "Sound Dog",
                 "Genres": [
@@ -2529,6 +2609,18 @@
                     "As I Lay Dying"
                 ],
                 "Url": "https://www.mezz.nl/programma/as-i-lay-dying/"
+            },
+            {
+                "Date": "2027-06-06",
+                "Venue": "Sound Dog",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Mad Max",
+                    "Wild Blaze"
+                ],
+                "Url": "https://sounddogbreda.nl/#mmm-mad-max--wild-blaze"
             },
             {
                 "Date": "2027-09-11",
@@ -2725,6 +2817,21 @@
                     "Uncle Acid & The Deadbeats"
                 ],
                 "Url": "https://www.abconcerts.be/nl/agenda/uncle-acid-the-deadbeats/a10Qw00000FPW45IAH"
+            },
+            {
+                "Date": "2027-02-14",
+                "Venue": "Ancienne Belgique",
+                "Genres": [
+                    "metalcore",
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Bury Tomorrow",
+                    "Stick To Your Guns",
+                    "Elwood Stray",
+                    "Windwaker"
+                ],
+                "Url": "https://www.abconcerts.be/nl/agenda/bury-tomorrow/a10Qw0000082KxJIAU"
             },
             {
                 "Date": "2027-02-16",
@@ -2966,6 +3073,17 @@
                 "Url": "https://www.abconcerts.be/nl/agenda/amenra/a10Qw00000Hx5ziIAB"
             },
             {
+                "Date": "2027-11-13",
+                "Venue": "Ancienne Belgique",
+                "Genres": [
+                    "nu metal"
+                ],
+                "Bands": [
+                    "Pleymo"
+                ],
+                "Url": "https://www.abconcerts.be/nl/agenda/pleymo/a10Qw00000J9QpxIAF"
+            },
+            {
                 "Date": "2027-12-01",
                 "Venue": "Ancienne Belgique",
                 "Genres": [
@@ -3108,6 +3226,99 @@
                 ],
                 "Url": "https://badhus.nl/events/rocking-roots/",
                 "Tribute": true
+            }
+        ]
+    },
+    {
+        "City": "Deinze",
+        "Latitude": "50.9833",
+        "Longitude": "3.5333",
+        "Gigs": [
+            {
+                "Date": "2027-01-07",
+                "Venue": "Elpee",
+                "Genres": [
+                    "death metal",
+                    "black metal"
+                ],
+                "Bands": [
+                    "Hate"
+                ],
+                "Url": "https://muziekcafeelpee.be/Home/ActiviteitDetail/94"
+            },
+            {
+                "Date": "2027-01-16",
+                "Venue": "Elpee",
+                "Genres": [
+                    "sludge metal",
+                    "stoner metal"
+                ],
+                "Bands": [
+                    "Savage Bolt"
+                ],
+                "Url": "https://muziekcafeelpee.be/Home/ActiviteitDetail/92"
+            },
+            {
+                "Date": "2027-02-27",
+                "Venue": "Elpee",
+                "Genres": [
+                    "progressive metal",
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Bear"
+                ],
+                "Url": "https://muziekcafeelpee.be/Home/ActiviteitDetail/88"
+            },
+            {
+                "Date": "2027-03-06",
+                "Venue": "Elpee",
+                "Genres": [
+                    "thrash metal",
+                    "death metal"
+                ],
+                "Bands": [
+                    "Day 40",
+                    "Wryngd"
+                ],
+                "Url": "https://muziekcafeelpee.be/Home/ActiviteitDetail/79"
+            },
+            {
+                "Date": "2027-04-24",
+                "Venue": "Elpee",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Grimville",
+                    "Skold's Bridle Reign"
+                ],
+                "Url": "https://muziekcafeelpee.be/Home/ActiviteitDetail/89"
+            },
+            {
+                "Date": "2027-05-16",
+                "Title": "Absolva 15th Anniversary Tour",
+                "Venue": "Elpee",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Absolva"
+                ],
+                "Url": "https://muziekcafeelpee.be/Home/ActiviteitDetail/84"
+            },
+            {
+                "Date": "2027-05-28",
+                "Venue": "Elpee",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "As The World Dies",
+                    "Fractured Insanity",
+                    "Imprisoned In Flesh"
+                ],
+                "Url": "https://muziekcafeelpee.be/Home/ActiviteitDetail/90"
             }
         ]
     },
@@ -3680,6 +3891,46 @@
         "Longitude": "5.0514",
         "Gigs": [
             {
+                "Date": "2026-12-05",
+                "Venue": "Hell",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Slaughter The Giant",
+                    "Moss Upon The Skull",
+                    "Boktor"
+                ],
+                "Url": "https://www.helldiest.com/event-info/slaughter-the-giant-moss-upon-the-skull-boktor"
+            },
+            {
+                "Date": "2026-12-06",
+                "Venue": "Hell",
+                "Genres": [
+                    "thrash metal",
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Cyclone",
+                    "Isabeau",
+                    "Axident",
+                    "Steamroller"
+                ],
+                "Url": "https://www.helldiest.com/event-info/cyclone-isabeau-axident-steamroller"
+            },
+            {
+                "Date": "2026-12-18",
+                "Venue": "Hell",
+                "Genres": [
+                    "thrash metal"
+                ],
+                "Bands": [
+                    "Defiance",
+                    "Game Over"
+                ],
+                "Url": "https://www.helldiest.com/event-info/defiance-game-over"
+            },
+            {
                 "Date": "2026-12-19",
                 "Venue": "Hell",
                 "Genres": [
@@ -3716,6 +3967,31 @@
                 "Tribute": true
             },
             {
+                "Date": "2027-01-30",
+                "Venue": "Hell",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Silverblade"
+                ],
+                "Url": "https://www.helldiest.com/event-info/silverblade-1"
+            },
+            {
+                "Date": "2027-02-13",
+                "Venue": "Hell",
+                "Genres": [
+                    "folk metal",
+                    "power metal"
+                ],
+                "Bands": [
+                    "Crusade of Bards",
+                    "Pandoras Key",
+                    "Morrigan's Echoes"
+                ],
+                "Url": "https://www.helldiest.com/event-info/crusade-of-bards-pandoras-key-morrigans-echoes"
+            },
+            {
                 "Date": "2027-02-27",
                 "Title": "Bloedmaan + Nyrak + Razernij",
                 "Venue": "Hell",
@@ -3728,6 +4004,55 @@
                     "Razernij"
                 ],
                 "Url": "https://www.helldiest.com/event-info/bloedmaan-nyrak-razernij"
+            },
+            {
+                "Date": "2027-03-14",
+                "Venue": "Hell",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Savage Master",
+                    "Spell"
+                ],
+                "Url": "https://www.helldiest.com/event-info/savage-master-spell"
+            },
+            {
+                "Date": "2027-03-20",
+                "Venue": "Hell",
+                "Genres": [
+                    "metalcore",
+                    "symphonic metal"
+                ],
+                "Bands": [
+                    "Souls of Diotima",
+                    "Solitude Within"
+                ],
+                "Url": "https://www.helldiest.com/event-info/souls-of-diotima-solitude-within-1"
+            },
+            {
+                "Date": "2027-05-28",
+                "Venue": "Hell",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Another Nameless Ghost"
+                ],
+                "Url": "https://www.helldiest.com/event-info/another-nameless-ghost-a-tribute-to-ghost-1",
+                "Tribute": true
+            },
+            {
+                "Date": "2027-07-03",
+                "Title": "Promise Down Fandag",
+                "Venue": "Hell",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Promise Down"
+                ],
+                "Url": "https://www.helldiest.com/event-info/promise-down-fandag-1"
             }
         ]
     },
@@ -4570,6 +4895,16 @@
                 "Url": "https://www.dynamo-eindhoven.nl/evenement/kingdom-of-giants-2027/"
             },
             {
+                "Date": "2027-04-10",
+                "Title": "Grindhoven 15th anniversary edition",
+                "Venue": "Dynamo",
+                "Genres": [
+                    "grindcore"
+                ],
+                "Bands": [],
+                "Url": "https://www.dynamo-eindhoven.nl/evenement/grindhoven-2/"
+            },
+            {
                 "Date": "2027-04-13",
                 "Venue": "Dynamo",
                 "Genres": [
@@ -4637,6 +4972,17 @@
                     "Urne"
                 ],
                 "Url": "https://www.effenaar.nl/agenda/nevermore/"
+            },
+            {
+                "Date": "2027-07-11",
+                "Venue": "Dynamo",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Six Feet Under"
+                ],
+                "Url": "https://www.dynamo-eindhoven.nl/evenement/six-feet-under-2027"
             },
             {
                 "Date": "2027-08-13",
@@ -4840,7 +5186,7 @@
         "Longitude": "6.6475",
         "Gigs": [
             {
-                "Date": "2027-01-31",
+                "Date": "2027-02-07",
                 "Venue": "Engelstede",
                 "Genres": [
                     "heavy metal"
@@ -4848,7 +5194,7 @@
                 "Bands": [
                     "Made in Purple"
                 ],
-                "Url": "https://engelstede.nl/",
+                "Url": "https://engelstede.nl/agenda/",
                 "Tribute": true
             }
         ]
@@ -4976,7 +5322,19 @@
         "City": "Gemert",
         "Latitude": "51.5155",
         "Longitude": "5.6994",
-        "Gigs": []
+        "Gigs": [
+            {
+                "Date": "2027-03-06",
+                "Title": "Temple of Rock",
+                "Venue": "Time Out",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://time-out.nl/temple-of-rock/",
+                "Tribute": true
+            }
+        ]
     },
     {
         "City": "Gent",
@@ -4997,6 +5355,60 @@
                     "TJE"
                 ],
                 "Url": "https://www.viernulvier.gent/nl/agenda/oathbreaker-7pyh"
+            },
+            {
+                "Date": "2026-12-17",
+                "Title": "IJZERsterK",
+                "Venue": "Kinky Star",
+                "Genres": [
+                    "post-metal",
+                    "stoner metal"
+                ],
+                "Bands": [
+                    "Ka'Una",
+                    "Stonemule"
+                ],
+                "Url": "https://www.kinkystar.com/nl/events/2026-12-17-ijzersterk-kauna-be-stonemule-be"
+            },
+            {
+                "Date": "2027-01-08",
+                "Title": "IJZERsterK",
+                "Venue": "Kinky Star",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Beyond Our Sight",
+                    "Aspidis"
+                ],
+                "Url": "https://www.kinkystar.com/nl/events/2027-01-08-ijzersterk-beyond-our-sight-be-aspidis-be"
+            },
+            {
+                "Date": "2027-01-21",
+                "Title": "IJZERsterK",
+                "Venue": "Kinky Star",
+                "Genres": [
+                    "doom metal",
+                    "stoner rock"
+                ],
+                "Bands": [
+                    "Cancervo",
+                    "Witchbox"
+                ],
+                "Url": "https://www.kinkystar.com/nl/events/2027-01-21-ijzersterk-cancervo-it-witchbox-be"
+            },
+            {
+                "Date": "2027-03-26",
+                "Title": "TRVE STVR",
+                "Venue": "Kinky Star",
+                "Genres": [
+                    "black metal"
+                ],
+                "Bands": [
+                    "Leed",
+                    "Valknir"
+                ],
+                "Url": "https://www.kinkystar.com/nl/events/2027-03-26-trve-stvr-leed-be-valknir-be"
             }
         ]
     },
@@ -5277,6 +5689,16 @@
                 "Url": "https://www.vera-groningen.nl/events/greenleaf-2026/"
             },
             {
+                "Date": "2027-01-08",
+                "Title": "Metal Battle Voorronde 2027",
+                "Venue": "Simplon",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://simplon.nl/events/metal-battle-voorronde-2027/"
+            },
+            {
                 "Date": "2027-01-09",
                 "Title": "Hackberry + Perfect Storm + A Liquid Landscape",
                 "Venue": "Vera",
@@ -5365,6 +5787,19 @@
                 "Url": "https://www.vera-groningen.nl/events/primitive-ring-2027/"
             },
             {
+                "Date": "2027-02-15",
+                "Venue": "De Oosterpoort",
+                "Genres": [
+                    "symphonic metal"
+                ],
+                "Bands": [
+                    "Tarja",
+                    "The Optimist In Me",
+                    "The Sky's"
+                ],
+                "Url": "https://www.spotgroningen.nl/programma/tarja/"
+            },
+            {
                 "Date": "2027-02-26",
                 "Venue": "Vera",
                 "Genres": [
@@ -5412,6 +5847,30 @@
                     "Agriculture"
                 ],
                 "Url": "https://www.spotgroningen.nl/programma/alcest/"
+            },
+            {
+                "Date": "2027-04-02",
+                "Venue": "Vera",
+                "Genres": [
+                    "post-metal",
+                    "sludge metal"
+                ],
+                "Bands": [
+                    "Hemelbestormer",
+                    "Turpentine Valley"
+                ],
+                "Url": "https://www.vera-groningen.nl/events/hemelbestormer-turpentine-valley-2027/"
+            },
+            {
+                "Date": "2027-05-15",
+                "Venue": "Vera",
+                "Genres": [
+                    "doom metal"
+                ],
+                "Bands": [
+                    "Windhand"
+                ],
+                "Url": "https://www.vera-groningen.nl/events/windhand-2027/"
             },
             {
                 "Date": "2027-06-22",
@@ -6197,6 +6656,16 @@
                 "Url": "https://metropool.nl/agenda/neuk"
             },
             {
+                "Date": "2027-03-27",
+                "Title": "Vloek van Twenthe 2027",
+                "Venue": "Innocent",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://vloekvantwenthe.nl/"
+            },
+            {
                 "Date": "2027-03-28",
                 "Title": "Legends of Rock Tribute Festival",
                 "Venue": "Metropool",
@@ -6235,6 +6704,21 @@
         "Latitude": "52.2292",
         "Longitude": "5.1669",
         "Gigs": [
+            {
+                "Date": "2027-01-29",
+                "Title": "METALCAFE Live",
+                "Venue": "Vorstin",
+                "Genres": [
+                    "death metal",
+                    "thrash metal"
+                ],
+                "Bands": [
+                    "Buried",
+                    "Damnation",
+                    "Klaïton"
+                ],
+                "Url": "https://vorstin.nl/agenda/metalcafe-live-29-01-2027/"
+            },
             {
                 "Date": "2027-04-10",
                 "Venue": "Vorstin",
@@ -6278,6 +6762,17 @@
                     "Beyond The Pale"
                 ],
                 "Url": "https://www.cpunt.nl/agenda/cryptosis-epistulum-beyond-the-pale"
+            },
+            {
+                "Date": "2027-03-19",
+                "Venue": "Cpunt",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Neuk!"
+                ],
+                "Url": "https://www.cpunt.nl/agenda/n3uk"
             },
             {
                 "Date": "2027-04-16",
@@ -6649,6 +7144,19 @@
                 ],
                 "Url": "https://zik-zak.be/agenda/ed-hunters-iron-maiden-tribute-2/",
                 "Tribute": true
+            },
+            {
+                "Date": "2027-03-13",
+                "Venue": "Zik-Zak",
+                "Genres": [
+                    "thrash metal",
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Cyclone",
+                    "Fallen Lillies"
+                ],
+                "Url": "https://zik-zak.be/agenda/cyclone-be-fallen-lillies-fr/"
             }
         ]
     },
@@ -7388,6 +7896,19 @@
                 ],
                 "Url": "https://www.corneel.nl/agenda/ghost/",
                 "Tribute": true
+            },
+            {
+                "Date": "2027-02-27",
+                "Venue": "Corneel",
+                "Genres": [
+                    "deathcore",
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Braces",
+                    "Suicide Prophet"
+                ],
+                "Url": "https://www.corneel.nl/agenda/braces/"
             }
         ]
     },
@@ -8472,6 +8993,17 @@
                     "Kammeraot"
                 ],
                 "Url": "https://azijnfabriek.nl/event/toxicshock-spear-kammeraot-23-01-2027/"
+            },
+            {
+                "Date": "2027-02-16",
+                "Venue": "ECI Cultuurfabriek",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Tim 'Ripper' Owens"
+                ],
+                "Url": "https://ecicultuurfabriek.nl/voorstelling/tim-ripper-owens/"
             },
             {
                 "Date": "2027-03-27",
@@ -9881,6 +10413,20 @@
                 "Url": "https://www.013.nl/programma/159174/crimson-glory"
             },
             {
+                "Date": "2027-05-26",
+                "Venue": "Hall Of Fame",
+                "Genres": [
+                    "sludge metal",
+                    "death metal"
+                ],
+                "Bands": [
+                    "Mantar",
+                    "Deathrite",
+                    "DOR"
+                ],
+                "Url": "https://hall-fame.nl/programma/mantar-deathrite-dor-11170707"
+            },
+            {
                 "Date": "2027-06-16",
                 "Venue": "013",
                 "Genres": [
@@ -10617,6 +11163,17 @@
                     "Savage Beat"
                 ],
                 "Url": "https://dbstudio.nl/event/zeke-usa/"
+            },
+            {
+                "Date": "2027-04-11",
+                "Venue": "Tivoli Vredenburg",
+                "Genres": [
+                    "alternative metal"
+                ],
+                "Bands": [
+                    "Wargasm"
+                ],
+                "Url": "https://www.tivolivredenburg.nl/agenda/47363510/wargasm-11-04-2027"
             },
             {
                 "Date": "2027-04-12",
@@ -11391,6 +11948,17 @@
                     "Geoff Tate"
                 ],
                 "Url": "https://poppodiumboerderij.nl/programma/geofftate2/"
+            },
+            {
+                "Date": "2027-04-01",
+                "Venue": "Boerderij",
+                "Genres": [
+                    "progressive metal"
+                ],
+                "Bands": [
+                    "Damian Wilson Legacy"
+                ],
+                "Url": "https://poppodiumboerderij.nl/programma/damianwilsonlegacy/"
             },
             {
                 "Date": "2027-04-04",
