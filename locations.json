@@ -314,18 +314,6 @@
                 "Url": "https://cafedestam.nl/"
             },
             {
-                "Date": "2026-12-05",
-                "Venue": "Little Church",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Mickey Lyxx",
-                    "Fodkua"
-                ],
-                "Url": "https://thelittlechurch.nl/view-events--tickets"
-            },
-            {
                 "Date": "2026-12-27",
                 "Title": "Metalfest V",
                 "Venue": "Little Church",
@@ -401,23 +389,6 @@
         "Latitude": "52.1561",
         "Longitude": "5.3878",
         "Gigs": [
-            {
-                "Date": "2026-12-05",
-                "Title": "Amersfoort Keihard",
-                "Venue": "Fluor",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Stoic",
-                    "Fallbrett",
-                    "Mindfool",
-                    "Made With Blood",
-                    "Anklebiters",
-                    "The Monkey Revolution"
-                ],
-                "Url": "https://fluor033.nl/programma/amersfoort-keihard/"
-            },
             {
                 "Date": "2027-04-03",
                 "Title": "Forever NU! Tour 2027",
@@ -1053,45 +1024,6 @@
         "Longitude": "4.4051",
         "Gigs": [
             {
-                "Date": "2026-12-05",
-                "Venue": "Lotto Arena",
-                "Genres": [
-                    "groove metal",
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Channel Zero"
-                ],
-                "Url": "https://www.ticketmaster.be/event/channel-zero-tickets/294865537"
-            },
-            {
-                "Date": "2026-12-05",
-                "Venue": "Trix",
-                "Genres": [
-                    "hardcore punk"
-                ],
-                "Bands": [
-                    "Spare Kid",
-                    "State Power"
-                ],
-                "Url": "https://www.trixonline.be/nl/event/spare-kid"
-            },
-            {
-                "Date": "2026-12-05",
-                "Venue": "Kavka Zappa",
-                "Genres": [
-                    "deathcore",
-                    "death metal"
-                ],
-                "Bands": [
-                    "Mental Cruelty",
-                    "Ov Sulfur",
-                    "Extermination Dismemberment",
-                    "Sun Eater"
-                ],
-                "Url": "https://kavka.be/event/mental-cruelty-ov-sulfur-extermination-dismemberment-sun-eater/"
-            },
-            {
                 "Date": "2026-12-06",
                 "Venue": "Kavka Zappa",
                 "Genres": [
@@ -1331,6 +1263,18 @@
                 "Url": "https://www.trixonline.be/nl/event/chat-pile-2"
             },
             {
+                "Date": "2027-02-11",
+                "Venue": "JC Kavka",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "One Step Closer",
+                    "Turn Of Phrase"
+                ],
+                "Url": "https://kavka.be/event/one-step-closer-turn-of-phrase/"
+            },
+            {
                 "Date": "2027-02-20",
                 "Title": "Fleddy Melculy + BEAR",
                 "Venue": "Kavka Zappa",
@@ -1461,6 +1405,19 @@
                     "Manowar"
                 ],
                 "Url": "https://www.ticketmaster.be/event/manowar-kings-of-metal-fighting-the-world-tour-2027-tickets/1603135770"
+            },
+            {
+                "Date": "2027-03-13",
+                "Title": "De Zwaarste Band",
+                "Venue": "Kavka Zappa",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "De Zwaarste Band"
+                ],
+                "Url": "https://kavka.be/event/de-grootste-metal-classics-uit-de-zwaarste-lijst-stubru/",
+                "Tribute": true
             },
             {
                 "Date": "2027-04-03",
@@ -1654,6 +1611,17 @@
                     "Majestica"
                 ],
                 "Url": "https://www.ticketmaster.be/event/powerwolf-moral--madness-word-tour-tickets/190741245"
+            },
+            {
+                "Date": "2027-11-18",
+                "Venue": "JC Kavka",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Avralize"
+                ],
+                "Url": "https://kavka.be/event/avralize/"
             }
         ]
     },
@@ -2287,21 +2255,6 @@
         "Longitude": "4.7683",
         "Gigs": [
             {
-                "Date": "2026-12-05",
-                "Title": "Satanklaas",
-                "Venue": "Phoenix",
-                "Genres": [
-                    "thrash metal",
-                    "grindcore"
-                ],
-                "Bands": [
-                    "Razorblade Messiah",
-                    "Hallowed Fire",
-                    "Stoeptegels"
-                ],
-                "Url": "https://poppodiumphoenix.nl/event/satanklaas-razorblade-messiah-hallowed-fire-stoeptegels/"
-            },
-            {
                 "Date": "2026-12-18",
                 "Venue": "Sound Dog",
                 "Genres": [
@@ -2653,18 +2606,6 @@
                     "Sleep Theory"
                 ],
                 "Url": "https://ing.arena.brussels/nl/show/papa-roach/"
-            },
-            {
-                "Date": "2026-12-05",
-                "Venue": "Botanique",
-                "Genres": [
-                    "stoner metal"
-                ],
-                "Bands": [
-                    "Kadavar",
-                    "Scott Hepple And The Sun Band"
-                ],
-                "Url": "https://botanique.be/nl/concert/kadavar-scott-hepple-and-sun-band-2026"
             },
             {
                 "Date": "2026-12-06",
@@ -3345,22 +3286,6 @@
         "Longitude": "4.3007",
         "Gigs": [
             {
-                "Date": "2026-12-05",
-                "Title": "Haagse Popweek Metal Night",
-                "Venue": "Paard",
-                "Genres": [
-                    "progressive metal",
-                    "deathcore",
-                    "thrash metal"
-                ],
-                "Bands": [
-                    "Luminance",
-                    "Discarded",
-                    "Narcolepsy"
-                ],
-                "Url": "https://www.paard.nl/event/paardcafe-haagse-popweek-metal-night/"
-            },
-            {
                 "Date": "2026-12-07",
                 "Venue": "Musicon",
                 "Genres": [
@@ -3890,19 +3815,6 @@
         "Latitude": "50.9847",
         "Longitude": "5.0514",
         "Gigs": [
-            {
-                "Date": "2026-12-05",
-                "Venue": "Hell",
-                "Genres": [
-                    "death metal"
-                ],
-                "Bands": [
-                    "Slaughter The Giant",
-                    "Moss Upon The Skull",
-                    "Boktor"
-                ],
-                "Url": "https://www.helldiest.com/event-info/slaughter-the-giant-moss-upon-the-skull-boktor"
-            },
             {
                 "Date": "2026-12-06",
                 "Venue": "Hell",
@@ -4514,17 +4426,6 @@
         "Latitude": "51.4416",
         "Longitude": "5.4697",
         "Gigs": [
-            {
-                "Date": "2026-12-05",
-                "Title": "Tribute Factory",
-                "Venue": "The Jack",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [],
-                "Url": "https://cafethejack.weticket.io/tribute-factory-1",
-                "Tribute": true
-            },
             {
                 "Date": "2026-12-06",
                 "Venue": "Dynamo",
@@ -7228,18 +7129,6 @@
         "Longitude": "6.0594",
         "Gigs": [
             {
-                "Date": "2026-12-05",
-                "Venue": "Flexiforum Live!",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Prowler'81"
-                ],
-                "Url": "https://flexiforum.live/events/prowler-81-iron-maiden-tribute-2026-12-05/",
-                "Tribute": true
-            },
-            {
                 "Date": "2027-01-09",
                 "Venue": "Flexiforum Live!",
                 "Genres": [
@@ -9751,19 +9640,6 @@
         "Longitude": "5.0913",
         "Gigs": [
             {
-                "Date": "2026-12-05",
-                "Venue": "Hall Of Fame",
-                "Genres": [
-                    "hardcore punk",
-                    "sludge metal"
-                ],
-                "Bands": [
-                    "Portrayal Of Guilt",
-                    "Crouch"
-                ],
-                "Url": "https://hall-fame.nl/programma/portrayal-of-guilt-111670556/"
-            },
-            {
                 "Date": "2026-12-06",
                 "Venue": "Hall Of Fame",
                 "Genres": [
@@ -9909,18 +9785,6 @@
                     "House Of Protection"
                 ],
                 "Url": "https://www.013.nl/programma/143444/imminence"
-            },
-            {
-                "Date": "2027-01-16",
-                "Venue": "Little Devil",
-                "Genres": [
-                    "heavy metal"
-                ],
-                "Bands": [
-                    "Pene Corrida"
-                ],
-                "Url": "https://www.littledevil.nl/calendar/pene-corrida-6/",
-                "Tribute": true
             },
             {
                 "Date": "2027-01-19",
@@ -10424,7 +10288,7 @@
                     "Deathrite",
                     "DOR"
                 ],
-                "Url": "https://hall-fame.nl/programma/mantar-deathrite-dor-11170707"
+                "Url": "https://hall-fame.nl/programma/mantar-deathrite-dor-111707077"
             },
             {
                 "Date": "2027-06-16",
@@ -10648,21 +10512,6 @@
                     "ništa"
                 ],
                 "Url": "https://www.denijverheid.org/event/2026-12-versterker-5-doom-night/"
-            },
-            {
-                "Date": "2026-12-05",
-                "Title": "Curselifter + Soulprison + SPEAR + Tigerknife",
-                "Venue": "Ekko",
-                "Genres": [
-                    "hardcore punk"
-                ],
-                "Bands": [
-                    "Curselifter",
-                    "Soulprison",
-                    "Spear",
-                    "Tigerknife"
-                ],
-                "Url": "https://ekko.nl/event/curselifter/"
             },
             {
                 "Date": "2026-12-06",
@@ -11401,7 +11250,7 @@
                     "Hippotraktor",
                     "Turpentine Valley"
                 ],
-                "Url": "https://kroepoekfabriek.nl/agenda/hippotraktor-2026/"
+                "Url": "https://kroepoekfabriek.nl/agenda/hippotraktor-turpentine-valley/"
             },
             {
                 "Date": "2027-02-20",
@@ -11517,18 +11366,6 @@
         "Longitude": "5.7047",
         "Gigs": [
             {
-                "Date": "2026-12-05",
-                "Venue": "Bosuil",
-                "Genres": [
-                    "industrial metal"
-                ],
-                "Bands": [
-                    "Stahlzeit"
-                ],
-                "Url": "https://www.debosuil.nl/programma/stahlzeit-za-2026/",
-                "Tribute": true
-            },
-            {
                 "Date": "2026-12-06",
                 "Venue": "Bosuil",
                 "Genres": [
@@ -11591,6 +11428,42 @@
                     "Blimp Trizkitz"
                 ],
                 "Url": "https://www.debosuil.nl/programma/forever-nu/",
+                "Tribute": true
+            },
+            {
+                "Date": "2027-12-03",
+                "Venue": "Bosuil",
+                "Genres": [
+                    "industrial metal"
+                ],
+                "Bands": [
+                    "Stahlzeit"
+                ],
+                "Url": "https://www.debosuil.nl/programma/stahlzeitvrijdag27/",
+                "Tribute": true
+            },
+            {
+                "Date": "2027-12-04",
+                "Venue": "Bosuil",
+                "Genres": [
+                    "industrial metal"
+                ],
+                "Bands": [
+                    "Stahlzeit"
+                ],
+                "Url": "https://www.debosuil.nl/programma/stahlzeitzaterdag27/",
+                "Tribute": true
+            },
+            {
+                "Date": "2027-12-05",
+                "Venue": "Bosuil",
+                "Genres": [
+                    "industrial metal"
+                ],
+                "Bands": [
+                    "Stahlzeit"
+                ],
+                "Url": "https://www.debosuil.nl/programma/stahlzeitzondag27/",
                 "Tribute": true
             }
         ]
