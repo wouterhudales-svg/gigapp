@@ -188,6 +188,26 @@
         ]
     },
     {
+        "City": "Aarschot",
+        "Latitude": "50.9868",
+        "Longitude": "4.8366",
+        "Gigs": [
+            {
+                "Date": "2027-02-27",
+                "Venue": "JC De Klinker",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Ocean Grove",
+                    "Unity TX",
+                    "Diamond Construct"
+                ],
+                "Url": "https://www.floodfloorshows.com/event/ocean-grove-de-klinker-aarschot"
+            }
+        ]
+    },
+    {
         "City": "Albergen",
         "Latitude": "52.3843",
         "Longitude": "6.7019",
@@ -2584,6 +2604,37 @@
                 ],
                 "Bands": [],
                 "Url": "https://sounddogbreda.nl/#dogzilla-metal-fest---part-ii"
+            }
+        ]
+    },
+    {
+        "City": "Brugge",
+        "Latitude": "51.2093",
+        "Longitude": "3.2247",
+        "Gigs": [
+            {
+                "Date": "2027-09-25",
+                "Title": "Hellfort 2027",
+                "Venue": "Het Entrepot",
+                "Genres": [
+                    "thrash metal",
+                    "death metal",
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Fleddy Melculy",
+                    "God Dethroned",
+                    "Harlott",
+                    "Struck A Nerve",
+                    "Slaughter The Giant",
+                    "No Kings Allowed",
+                    "Criminal Judge",
+                    "Steamroller",
+                    "Traels",
+                    "Alludence",
+                    "Wryngd"
+                ],
+                "Url": "https://hellfort.be/"
             }
         ]
     },
@@ -6187,6 +6238,27 @@
         ]
     },
     {
+        "City": "Hasselt",
+        "Latitude": "50.9307",
+        "Longitude": "5.3325",
+        "Gigs": [
+            {
+                "Date": "2027-04-30",
+                "Venue": "Club AFF",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Revocation",
+                    "Defeated Sanity",
+                    "Gorod",
+                    "Carnosus"
+                ],
+                "Url": "https://aff.be/events/revocation/"
+            }
+        ]
+    },
+    {
         "City": "Heerhugowaard",
         "Latitude": "52.6629",
         "Longitude": "4.8286",
@@ -6933,6 +7005,33 @@
                     "Closed Grip"
                 ],
                 "Url": "https://manifesto-hoorn.nl/productie/plaguefest/"
+            }
+        ]
+    },
+    {
+        "City": "Houthalen-Helchteren",
+        "Latitude": "51.0333",
+        "Longitude": "5.3833",
+        "Gigs": [
+            {
+                "Date": "2027-05-08",
+                "Title": "Helcity Open Air",
+                "Venue": "Helcity Open Air",
+                "Genres": [
+                    "heavy metal",
+                    "death metal"
+                ],
+                "Bands": [
+                    "Ars Veneficium",
+                    "Asenblut",
+                    "Carnation",
+                    "Criminal Judge",
+                    "Fireforce",
+                    "Guttural Disgorge",
+                    "Magic Kingdom",
+                    "Nitrogods"
+                ],
+                "Url": "https://www.helcity.be/line-up"
             }
         ]
     },
