@@ -2020,6 +2020,25 @@
         ]
     },
     {
+        "City": "Asse",
+        "Latitude": "50.9101",
+        "Longitude": "4.1984",
+        "Gigs": [
+            {
+                "Date": "2026-12-19",
+                "Venue": "'t Smiske",
+                "Genres": [
+                    "thrash metal"
+                ],
+                "Bands": [
+                    "Sanity's Rage",
+                    "Senttura"
+                ],
+                "Url": "https://tsmiske.be/programma/smiske-hard-senttura-en-sanity-rage"
+            }
+        ]
+    },
+    {
         "City": "Assen",
         "Latitude": "52.9928",
         "Longitude": "6.5643",
@@ -2885,6 +2904,20 @@
                     "Cult Of Luna"
                 ],
                 "Url": "https://www.abconcerts.be/nl/agenda/cult-of-luna/a10Qw00000HH0g9IAD"
+            },
+            {
+                "Date": "2027-03-13",
+                "Venue": "Botanique",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "PeelingFlesh",
+                    "Snuffed On Sight",
+                    "Corpse Pile",
+                    "Girl of Glass"
+                ],
+                "Url": "https://botanique.be/nl/concert/peelingflesh-snuffed-sight-corpse-pile-girl-glass-2027"
             },
             {
                 "Date": "2027-03-15",
@@ -5236,6 +5269,27 @@
         ]
     },
     {
+        "City": "Fontaine-l'Évêque",
+        "Latitude": "50.4091",
+        "Longitude": "4.3243",
+        "Gigs": [
+            {
+                "Date": "2027-02-27",
+                "Venue": "MCP Apache",
+                "Genres": [
+                    "black metal"
+                ],
+                "Bands": [
+                    "Ch'ahom",
+                    "Evil Warriors",
+                    "Balmog",
+                    "Bokkerijders"
+                ],
+                "Url": "https://www.facebook.com/events/mcp-apache-music-evenements/black-khaos-assault-20273-at-mcp-apache270227-chahom-evil-warriors-balmog-tba/1890152852363293/"
+            }
+        ]
+    },
+    {
         "City": "Frasnes-lez-Anvaing",
         "Latitude": "50.6821",
         "Longitude": "3.5629",
@@ -5310,6 +5364,21 @@
                 "Url": "https://www.viernulvier.gent/nl/agenda/oathbreaker-7pyh"
             },
             {
+                "Date": "2026-12-11",
+                "Venue": "JH Asgaard",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Stampin' Ground",
+                    "Broken Ankles",
+                    "Premonition",
+                    "Impact",
+                    "Inherited"
+                ],
+                "Url": "https://stampingroundghent.eventsquare.store/en/n2msqx78x2uh/rtze0qagpqwg"
+            },
+            {
                 "Date": "2026-12-17",
                 "Title": "IJZERsterK",
                 "Venue": "Kinky Star",
@@ -5362,6 +5431,18 @@
                     "Valknir"
                 ],
                 "Url": "https://www.kinkystar.com/nl/events/2027-03-26-trve-stvr-leed-be-valknir-be"
+            },
+            {
+                "Date": "2027-08-28",
+                "Venue": "JH Asgaard",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Torture",
+                    "Junkyard"
+                ],
+                "Url": "https://tortureghent.eventsquare.store/en/3bdxjglrcrtv/mqlhgqaq5xtd"
             }
         ]
     },
@@ -7286,6 +7367,77 @@
         "Longitude": "3.2650",
         "Gigs": [
             {
+                "Date": "2027-01-16",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Arkangel",
+                    "Liar",
+                    "Length Of Time",
+                    "Primal Age"
+                ],
+                "Url": "https://hard-to-the-core.eventsquare.store/nl/5bude78ffftk/h7zi55eypbdb"
+            },
+            {
+                "Date": "2027-02-11",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "folk metal"
+                ],
+                "Bands": [
+                    "Svartsot",
+                    "Trold",
+                    "Morgarten"
+                ],
+                "Url": "https://svartsot-kortrijk.eventsquare.store/nl/bfcl1npjliow/zvdr8hxcogup"
+            },
+            {
+                "Date": "2027-02-21",
+                "Title": "Shred Fest",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Obscura",
+                    "Pestilence",
+                    "Cryptic Shift",
+                    "Thus",
+                    "Dvrk"
+                ],
+                "Url": "https://shred-fest-kortrijk.eventsquare.store/nl/94twu1tbzsvg/8txwkxvwxnyd"
+            },
+            {
+                "Date": "2027-03-07",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "power metal"
+                ],
+                "Bands": [
+                    "Theocracy",
+                    "Sunburst",
+                    "Signum Regis"
+                ],
+                "Url": "https://theocracy-kortrijk.eventsquare.store/nl/skr5frlqkyxa/a9rnzmkfocmi"
+            },
+            {
+                "Date": "2027-03-13",
+                "Title": "Old School Thrash Fest",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "thrash metal"
+                ],
+                "Bands": [
+                    "Warhead",
+                    "Dead Serious",
+                    "Death Valley Knights",
+                    "Devil's Henchmen"
+                ],
+                "Url": "https://www.facebook.com/events/1466741661862473/"
+            },
+            {
                 "Date": "2027-03-20",
                 "Venue": "De Kreun",
                 "Genres": [
@@ -7296,6 +7448,44 @@
                 ],
                 "Url": "https://www.wildewesten.be/nl/event/de-zwaarste-band",
                 "Tribute": true
+            },
+            {
+                "Date": "2027-03-24",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "black metal"
+                ],
+                "Bands": [
+                    "Thulcandra",
+                    "Yoth Iria",
+                    "Vorga"
+                ],
+                "Url": "https://thulcandra-kortrijk.eventsquare.store/nl/arrenvprqttq/xtc6i1qo08xj"
+            },
+            {
+                "Date": "2027-03-25",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Party Cannon",
+                    "Internal Bleeding",
+                    "Guttural Slug"
+                ],
+                "Url": "https://shop.ticket.monster/event/party-canon-internal-bleeding-guttural-slug-6ypp70"
+            },
+            {
+                "Date": "2027-05-21",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Memphis May Fire",
+                    "Dead By April"
+                ],
+                "Url": "https://memphis-may-fire-kortrijk.eventsquare.store/nl/3bjkmz6cgx0m/51fjcykcja9u"
             },
             {
                 "Date": "2027-08-05",
@@ -7980,6 +8170,20 @@
                     "Hessian"
                 ],
                 "Url": "https://www.lazone.be/crouch-gand-daggers-liege-hessian-gand/"
+            },
+            {
+                "Date": "2027-01-23",
+                "Venue": "La Zone",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Fight From Within",
+                    "Nicolas Cage Fighter",
+                    "Gore Force V",
+                    "Divine Torment"
+                ],
+                "Url": "https://www.lazone.be/divine-torment-gore-force-v-nicolas-cage-fighter-fight-from-within/"
             }
         ]
     },
@@ -8334,6 +8538,31 @@
                 ],
                 "Url": "https://despotmiddelburg.nl/programma/forever-nu-chop-suey-slip-not-uk-blimp-trizkitz-lp-tribute-uk",
                 "Tribute": true
+            }
+        ]
+    },
+    {
+        "City": "Mol",
+        "Latitude": "51.1919",
+        "Longitude": "5.1166",
+        "Gigs": [
+            {
+                "Date": "2027-05-15",
+                "Title": "Goera Rock Metalfest",
+                "Venue": "Goera Rock",
+                "Genres": [
+                    "thrash metal"
+                ],
+                "Bands": [
+                    "Carasidem",
+                    "Voliere",
+                    "Dead Serious",
+                    "Moments",
+                    "Sanity's Rage",
+                    "Rammkraft",
+                    "No Kings Allowed"
+                ],
+                "Url": "https://www.goerarock.com/"
             }
         ]
     },
@@ -8798,6 +9027,37 @@
                     "Dark Intentions"
                 ],
                 "Url": "https://www.cafeoudbrabant.nl/"
+            }
+        ]
+    },
+    {
+        "City": "Oostmalle",
+        "Latitude": "51.3000",
+        "Longitude": "4.7333",
+        "Gigs": [
+            {
+                "Date": "2026-12-17",
+                "Venue": "Klub K",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Backfire!",
+                    "The Young Ones"
+                ],
+                "Url": "https://www.kempheonderstroom.com/events/backfire-nl-the-young-ones-nl"
+            },
+            {
+                "Date": "2027-03-05",
+                "Venue": "Klub K",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Downset",
+                    "Powerstroke"
+                ],
+                "Url": "https://app.eventhaus.be/event/58/downset-powerstroke"
             }
         ]
     },
@@ -9374,6 +9634,52 @@
                     "Sathanas In Gloriam 666"
                 ],
                 "Url": "https://baroeg.nl/productie/sathanas-in-gloriam-666/"
+            }
+        ]
+    },
+    {
+        "City": "Seraing",
+        "Latitude": "50.5836",
+        "Longitude": "5.5012",
+        "Gigs": [
+            {
+                "Date": "2027-02-10",
+                "Venue": "OM",
+                "Genres": [
+                    "symphonic metal"
+                ],
+                "Bands": [
+                    "Tarja"
+                ],
+                "Url": "https://omconcerts.be/nl/concert/tarja/"
+            },
+            {
+                "Date": "2027-02-14",
+                "Venue": "OM",
+                "Genres": [
+                    "grindcore"
+                ],
+                "Bands": [
+                    "Napalm Death",
+                    "Misery Index",
+                    "Author & Punisher",
+                    "Habak",
+                    "Piece"
+                ],
+                "Url": "https://omconcerts.be/nl/concert/napalm-death/"
+            },
+            {
+                "Date": "2027-02-18",
+                "Venue": "OM",
+                "Genres": [
+                    "black metal"
+                ],
+                "Bands": [
+                    "Enslaved",
+                    "Sólstafir",
+                    "Gaahls Wyrd"
+                ],
+                "Url": "https://omconcerts.be/nl/concert/enslaved-solstafir-gaahls-wyrd/"
             }
         ]
     },
