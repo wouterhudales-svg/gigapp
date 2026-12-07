@@ -81,7 +81,7 @@
                     "Martyr",
                     "Picture"
                 ],
-                "Url": "https://www.willem-twee.nl/alle-activiteiten/allied-forces-reunie"
+                "Url": "https://www.willem-twee.nl/alle-activiteiten/allied-forces-reunie-111681096"
             },
             {
                 "Date": "2027-05-14",
@@ -5532,6 +5532,20 @@
                     "Kludde"
                 ],
                 "Url": "https://www.ojcmaddogs.nl/event/asgrauw-album-release-show"
+            },
+            {
+                "Date": "2026-12-20",
+                "Title": "The BullHammers - laatste concert",
+                "Venue": "OJC Maddogs",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "The BullHammers",
+                    "Maleza",
+                    "Slecht"
+                ],
+                "Url": "https://www.ojcmaddogs.nl/event/the-bullhammers-maleza-slecht"
             }
         ]
     },
@@ -8509,6 +8523,17 @@
                     "Coltaine"
                 ],
                 "Url": "https://www.doornroosje.nl/event/rezn-2/"
+            },
+            {
+                "Date": "2027-03-07",
+                "Venue": "Merleyn",
+                "Genres": [
+                    "doom metal"
+                ],
+                "Bands": [
+                    "Smote"
+                ],
+                "Url": "https://www.doornroosje.nl/event/smote/"
             },
             {
                 "Date": "2027-04-04",
