@@ -550,6 +550,20 @@
                 "Url": "https://www.melkweg.nl/nl/agenda/kadavar-09-12-2026/"
             },
             {
+                "Date": "2026-12-10",
+                "Title": "Letz Zep + Aerochicks",
+                "Venue": "Melkweg",
+                "Genres": [
+                    "hard rock"
+                ],
+                "Bands": [
+                    "Letz Zep",
+                    "Aerochicks"
+                ],
+                "Url": "https://www.melkweg.nl/nl/agenda/letz-zep-10-12-2026/",
+                "Tribute": true
+            },
+            {
                 "Date": "2026-12-11",
                 "Title": "HC Punk AMS",
                 "Venue": "OCCII",
@@ -3192,6 +3206,19 @@
         "Latitude": "53.2610",
         "Longitude": "6.0356",
         "Gigs": [
+            {
+                "Date": "2026-12-12",
+                "Title": "Letz Zep – Led Zeppelin tribute",
+                "Venue": "Badhûs",
+                "Genres": [
+                    "hard rock"
+                ],
+                "Bands": [
+                    "Letz Zep"
+                ],
+                "Url": "https://badhus.nl/events/letz-zep/",
+                "Tribute": true
+            },
             {
                 "Date": "2027-01-30",
                 "Title": "Mechanical Animal",
@@ -8183,6 +8210,22 @@
                     "Divine Torment"
                 ],
                 "Url": "https://www.lazone.be/divine-torment-gore-force-v-nicolas-cage-fighter-fight-from-within/"
+            },
+            {
+                "Date": "2027-01-30",
+                "Title": "Wolves Scream + Concessions + November + Cold Veins",
+                "Venue": "La Zone",
+                "Genres": [
+                    "metalcore",
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Wolves Scream",
+                    "Concessions",
+                    "November",
+                    "Cold Veins"
+                ],
+                "Url": "https://www.lazone.be/wolves-scream-concessions-qc-november-fr-cold-veins/"
             }
         ]
     },
@@ -8966,6 +9009,21 @@
                     "Wheel"
                 ],
                 "Url": "https://www.doornroosje.nl/event/karnivool/"
+            },
+            {
+                "Date": "2027-10-22",
+                "Title": "Septicflesh + Old Man's Child + Hellripper",
+                "Venue": "Doornroosje",
+                "Genres": [
+                    "symphonic metal",
+                    "death metal"
+                ],
+                "Bands": [
+                    "Septicflesh",
+                    "Old Man's Child",
+                    "Hellripper"
+                ],
+                "Url": "https://www.doornroosje.nl/event/septicflesh-old-mans-child/"
             }
         ]
     },
@@ -9670,6 +9728,17 @@
                     "Gaahls Wyrd"
                 ],
                 "Url": "https://omconcerts.be/nl/concert/enslaved-solstafir-gaahls-wyrd/"
+            },
+            {
+                "Date": "2027-05-08",
+                "Venue": "OM",
+                "Genres": [
+                    "doom metal"
+                ],
+                "Bands": [
+                    "SUNN O)))"
+                ],
+                "Url": "https://omconcerts.be/nl/agenda/sunn-o/"
             }
         ]
     },
@@ -9976,6 +10045,19 @@
         "Latitude": "51.3358",
         "Longitude": "3.8278",
         "Gigs": [
+            {
+                "Date": "2026-12-11",
+                "Title": "Letz Zep – Led Zeppelin tribute",
+                "Venue": "Poppodium De Pit",
+                "Genres": [
+                    "hard rock"
+                ],
+                "Bands": [
+                    "Letz Zep"
+                ],
+                "Url": "https://www.poppodiumdepit.nl/productie/led-zeppelin-tribute/",
+                "Tribute": true
+            },
             {
                 "Date": "2026-12-12",
                 "Title": "Crowfest",
