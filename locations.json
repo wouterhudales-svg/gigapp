@@ -12765,7 +12765,9 @@
                     "No Permission",
                     "Klont"
                 ],
-                "Url": "https://www.facebook.com/events/2370349660484953/"
+                "Url": "https://www.facebook.com/events/2370349660484953/",
+                "ImageSource": "https://wouterhudales-svg.github.io/gigapp/images/beukfeest-50.jpg",
+                "Featured": true
             }
         ]
     },
@@ -13518,6 +13520,7 @@
                     "Abhorrent Rift"
                 ],
                 "Url": "https://www.hedon-zwolle.nl/voorstelling/32984/hedon-zwaar-nieuwjaar/",
+                "ImageSource": "https://wouterhudales-svg.github.io/gigapp/images/hedon-zwaar-nieuwjaar-2027.jpg",
                 "Featured": true
             },
             {
