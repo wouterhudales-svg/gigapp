@@ -389,7 +389,18 @@
         "City": "Alphen aan de Rijn",
         "Latitude": "52.1292",
         "Longitude": "4.6556",
-        "Gigs": []
+        "Gigs": [
+            {
+                "Date": "2027-03-26",
+                "Title": "Threefold Fury",
+                "Venue": "Max Poppodium",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1631708774950372"
+            }
+        ]
     },
     {
         "City": "Amersfoort",
@@ -602,6 +613,19 @@
                     "MetallicX"
                 ],
                 "Url": "https://www.thecaveamsterdam.nl/events/20261212",
+                "Tribute": true
+            },
+            {
+                "Date": "2026-12-12",
+                "Title": "Lemmy Lives Veldtocht 2026: Iron Fist plays Motörhead",
+                "Venue": "The Cave",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Iron Fist"
+                ],
+                "Url": "https://www.facebook.com/events/845838711913483/",
                 "Tribute": true
             },
             {
@@ -1001,6 +1025,20 @@
                 "Url": "https://www.afaslive.nl/agenda/bruce-dickinson"
             },
             {
+                "Date": "2027-12-03",
+                "Title": "Annisokay – Anchorage Tour",
+                "Venue": "Melkweg",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Annisokay",
+                    "Zero 9:36",
+                    "Archers"
+                ],
+                "Url": "https://www.melkweg.nl/nl/agenda/annisokay-03-12-2027/"
+            },
+            {
                 "Date": "2027-12-04",
                 "Venue": "Ziggo Dome",
                 "Genres": [
@@ -1095,6 +1133,17 @@
                     "A.A. Williams"
                 ],
                 "Url": "https://www.trixonline.be/nl/event/chelsea-wolfe-3"
+            },
+            {
+                "Date": "2026-12-19",
+                "Title": "Catacombfest Winter 2026",
+                "Venue": "Vizit",
+                "Genres": [
+                    "black metal",
+                    "death metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1762602814745661/"
             },
             {
                 "Date": "2027-01-14",
@@ -1428,6 +1477,18 @@
                 "Tribute": true
             },
             {
+                "Date": "2027-03-20",
+                "Venue": "Trix",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Heideroosjes",
+                    "Politie Warnsveld"
+                ],
+                "Url": "https://www.facebook.com/events/2490256104742333"
+            },
+            {
                 "Date": "2027-04-03",
                 "Title": "SAMHAIN 2027",
                 "Venue": "Trix",
@@ -1484,6 +1545,18 @@
                     "Bloedmaan"
                 ],
                 "Url": "https://www.trixonline.be/nl/event/samhain-2027-1"
+            },
+            {
+                "Date": "2027-04-14",
+                "Venue": "Kavka Zappa",
+                "Genres": [
+                    "metalcore",
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Boundaries"
+                ],
+                "Url": "https://www.facebook.com/events/1689048359477721"
             },
             {
                 "Date": "2027-04-25",
@@ -1797,8 +1870,10 @@
                     "thrash metal"
                 ],
                 "Bands": [
-                    "Deathisfaction",
-                    "Traumatism"
+                    "Traumatism",
+                    "Dead Man's Walk",
+                    "Bullshit Generator",
+                    "Deathisfaction"
                 ],
                 "Url": "https://www.willemeen.nl/programma/brutal-insanity-new-year-fest-2027/"
             },
@@ -1936,6 +2011,19 @@
                 "Url": "https://www.willemeen.nl/programma/high-spirits-savage-master/"
             },
             {
+                "Date": "2027-03-06",
+                "Venue": "Café Bosch",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Depressive Witches",
+                    "Mouflon",
+                    "Bullshit Generator"
+                ],
+                "Url": "https://www.facebook.com/events/1404805471804747/"
+            },
+            {
                 "Date": "2027-03-10",
                 "Title": "W1-café",
                 "Venue": "Willemeen",
@@ -2055,6 +2143,27 @@
         "Gigs": []
     },
     {
+        "City": "Ath",
+        "Latitude": "50.6311",
+        "Longitude": "3.7769",
+        "Gigs": [
+            {
+                "Date": "2027-02-13",
+                "Title": "Sabotage – Black Sabbath tribute",
+                "Venue": "Warlord Ath",
+                "Genres": [
+                    "doom metal",
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Sabotage"
+                ],
+                "Url": "https://www.facebook.com/events/1553856146487430/",
+                "Tribute": true
+            }
+        ]
+    },
+    {
         "City": "Baarlo",
         "Latitude": "51.3317",
         "Longitude": "6.0961",
@@ -2149,6 +2258,39 @@
         "Latitude": "51.85667",
         "Longitude": "4.53472",
         "Gigs": []
+    },
+    {
+        "City": "Beerse",
+        "Latitude": "51.3191",
+        "Longitude": "4.8564",
+        "Gigs": [
+            {
+                "Date": "2026-12-12",
+                "Title": "Heavy Christmas",
+                "Venue": "De Schrans",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Dallas 1pm"
+                ],
+                "Url": "https://www.facebook.com/events/1019270897272425/",
+                "Tribute": true
+            },
+            {
+                "Date": "2027-03-19",
+                "Venue": "De Schrans",
+                "Genres": [
+                    "heavy metal",
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Fleddy Melculy",
+                    "Moments"
+                ],
+                "Url": "https://www.facebook.com/events/1332499898238634/"
+            }
+        ]
     },
     {
         "City": "Bergen op Zoom",
@@ -2741,6 +2883,20 @@
                 "Url": "https://www.abconcerts.be/nl/agenda/channel-zero/a10Qw000003bNiNIAU"
             },
             {
+                "Date": "2026-12-12",
+                "Venue": "Brasserie de la Mule",
+                "Genres": [
+                    "grindcore"
+                ],
+                "Bands": [
+                    "30,000 Monkies",
+                    "Jhenma",
+                    "Bog",
+                    "Mesmerdosed"
+                ],
+                "Url": "https://www.facebook.com/events/1580185086744887"
+            },
+            {
                 "Date": "2026-12-13",
                 "Venue": "Ancienne Belgique",
                 "Genres": [
@@ -2765,6 +2921,18 @@
                     "Pigz"
                 ],
                 "Url": "https://botanique.be/nl/concert/hippotraktor-pigz-2026"
+            },
+            {
+                "Date": "2026-12-18",
+                "Venue": "Brasserie de la Mule",
+                "Genres": [
+                    "sludge metal"
+                ],
+                "Bands": [
+                    "Modder",
+                    "Juneau"
+                ],
+                "Url": "https://www.facebook.com/events/1990448164975507"
             },
             {
                 "Date": "2027-01-15",
@@ -2995,6 +3163,20 @@
                 "Url": "https://botanique.be/nl/concert/knives-2027"
             },
             {
+                "Date": "2027-04-03",
+                "Venue": "La Source Beer Co",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Neid",
+                    "Vivere Merda",
+                    "Pesticide",
+                    "Ecocidal"
+                ],
+                "Url": "https://www.facebook.com/events/1417713366742793/"
+            },
+            {
                 "Date": "2027-04-04",
                 "Venue": "Ancienne Belgique",
                 "Genres": [
@@ -3179,6 +3361,19 @@
                     "Unfinished"
                 ],
                 "Url": "https://www.capsloc.nl/programma/proxima-flare-hurryland-subspectral-unfinished/"
+            },
+            {
+                "Date": "2027-04-24",
+                "Title": "Ghost Tribute: Ritual",
+                "Venue": "Capsloc",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Ritual"
+                ],
+                "Url": "https://www.capsloc.nl/programma/ghost-tribute/",
+                "Tribute": true
             }
         ]
     },
@@ -3385,6 +3580,26 @@
                 ],
                 "Bands": [],
                 "Url": "https://koornbeurs.nl/agenda/"
+            },
+            {
+                "Date": "2027-01-09",
+                "Title": "Metalcafé #90",
+                "Venue": "Koornbeurs",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1165810665939998/"
+            },
+            {
+                "Date": "2027-02-13",
+                "Title": "Metalcafé XXL 2027",
+                "Venue": "Koornbeurs",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1904076377272646/"
             }
         ]
     },
@@ -3503,6 +3718,21 @@
                 "Url": "https://musicon.nl/event/loud-heavy-miasmes-asgrauw-bokkenrijers/"
             },
             {
+                "Date": "2027-01-29",
+                "Title": "Narcolepsy EP release",
+                "Venue": "Musicon",
+                "Genres": [
+                    "speed metal",
+                    "thrash metal"
+                ],
+                "Bands": [
+                    "Narcolepsy",
+                    "Hellevorst",
+                    "Tombstone"
+                ],
+                "Url": "https://musicon.nl/event/narcolepsy-ep-release-hellevorst-tombstone/"
+            },
+            {
                 "Date": "2027-02-03",
                 "Title": "Girlpower On Stage",
                 "Venue": "Musicon",
@@ -3616,6 +3846,18 @@
                 "Tribute": true
             },
             {
+                "Date": "2027-04-14",
+                "Venue": "Musicon",
+                "Genres": [
+                    "black metal"
+                ],
+                "Bands": [
+                    "Power From Hell",
+                    "Devastator"
+                ],
+                "Url": "https://musicon.nl/event/power-from-hell-devastator/"
+            },
+            {
                 "Date": "2027-04-25",
                 "Venue": "Musicon",
                 "Genres": [
@@ -3676,6 +3918,33 @@
                     "Straight To The Bar"
                 ],
                 "Url": "https://bastionv.be/event/0x3/concerten__liar_30th_anniversary_show_ism_rocknload___hambiance_vzw"
+            },
+            {
+                "Date": "2027-01-23",
+                "Title": "The New Era presents Metalnight",
+                "Venue": "Bastion V",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Beyond Our Sight",
+                    "Delve",
+                    "Titans"
+                ],
+                "Url": "https://www.bastionvijf.be/event/WZZ/concerten__the_new_era_presents_metalnight"
+            },
+            {
+                "Date": "2027-01-30",
+                "Venue": "Bastion V",
+                "Genres": [
+                    "black metal"
+                ],
+                "Bands": [
+                    "Asagraum",
+                    "Deathless Void",
+                    "Radbraker"
+                ],
+                "Url": "https://www.facebook.com/events/952705747791443"
             }
         ]
     },
@@ -3902,6 +4171,17 @@
                     "Only Human"
                 ],
                 "Url": "https://www.burgerweeshuis.nl/events/uuhai"
+            },
+            {
+                "Date": "2027-04-08",
+                "Title": "Motörhead Undercoversessie",
+                "Venue": "De Hip",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1721269205868498/",
+                "Tribute": true
             }
         ]
     },
@@ -3982,6 +4262,18 @@
                     "Morrigan's Echoes"
                 ],
                 "Url": "https://www.helldiest.com/event-info/crusade-of-bards-pandoras-key-morrigans-echoes"
+            },
+            {
+                "Date": "2027-02-20",
+                "Venue": "Hell",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Smoulder",
+                    "Triumpher"
+                ],
+                "Url": "https://www.helldiest.com/event-info/smoulder-triumpher"
             },
             {
                 "Date": "2027-02-27",
@@ -4332,6 +4624,18 @@
                     "Savage"
                 ],
                 "Url": "https://iduna.nl/agenda/drachten-deathfest-3/"
+            },
+            {
+                "Date": "2027-03-02",
+                "Title": "Blaze Bayley – Iron Maiden anniversary",
+                "Venue": "Iduna",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Blaze Bayley"
+                ],
+                "Url": "https://iduna.nl/agenda/blaze-bayley-iron-maiden-anniversary/"
             },
             {
                 "Date": "2027-03-05",
@@ -5078,6 +5382,23 @@
         ]
     },
     {
+        "City": "Elsloo",
+        "Latitude": "50.9503",
+        "Longitude": "5.7711",
+        "Gigs": [
+            {
+                "Date": "2027-04-10",
+                "Title": "Spoor Metalfest",
+                "Venue": "Spoor",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1730188868821161/"
+            }
+        ]
+    },
+    {
         "City": "Emmeloord",
         "Latitude": "52.7065",
         "Longitude": "5.7604",
@@ -5158,6 +5479,16 @@
                     "Tim \"Ripper\" Owens"
                 ],
                 "Url": "https://poppodiumemmen.nl/all-events/?event=3847"
+            },
+            {
+                "Date": "2027-05-22",
+                "Title": "Metalyard 2027",
+                "Venue": "De Deele",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1746715279920738"
             }
         ]
     },
@@ -5223,6 +5554,16 @@
                 "Tribute": true
             },
             {
+                "Date": "2026-12-19",
+                "Title": "All Metal Madness III",
+                "Venue": "Buurtcafé De Stadsgraaf",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/3470821006422930"
+            },
+            {
                 "Date": "2027-01-16",
                 "Venue": "Metropool",
                 "Genres": [
@@ -5269,6 +5610,49 @@
         "Longitude": "4.3243",
         "Gigs": [
             {
+                "Date": "2026-12-12",
+                "Venue": "MCP Apache",
+                "Genres": [
+                    "grindcore",
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Stoma",
+                    "My Minds Mine",
+                    "Travølta",
+                    "Mucus",
+                    "Teigne",
+                    "Vermin Hate"
+                ],
+                "Url": "https://www.facebook.com/events/857914580665987/"
+            },
+            {
+                "Date": "2026-12-20",
+                "Venue": "MCP Apache",
+                "Genres": [
+                    "thrash metal"
+                ],
+                "Bands": [
+                    "Defiance",
+                    "Game Over",
+                    "Dead Serious"
+                ],
+                "Url": "https://www.facebook.com/events/1517845103472556/"
+            },
+            {
+                "Date": "2027-01-28",
+                "Venue": "MCP Apache",
+                "Genres": [
+                    "stoner metal"
+                ],
+                "Bands": [
+                    "Dope Purple",
+                    "Turbosaurus",
+                    "Trakass"
+                ],
+                "Url": "https://www.facebook.com/events/1117007281196329"
+            },
+            {
                 "Date": "2027-02-27",
                 "Venue": "MCP Apache",
                 "Genres": [
@@ -5281,6 +5665,33 @@
                     "Bokkerijders"
                 ],
                 "Url": "https://www.facebook.com/events/mcp-apache-music-evenements/black-khaos-assault-20273-at-mcp-apache270227-chahom-evil-warriors-balmog-tba/1890152852363293/"
+            },
+            {
+                "Date": "2027-03-03",
+                "Venue": "MCP Apache",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Creatures",
+                    "Sons Of Lioth",
+                    "Drenalize"
+                ],
+                "Url": "https://www.facebook.com/events/2877326439302160/"
+            },
+            {
+                "Date": "2027-03-07",
+                "Venue": "MCP Apache",
+                "Genres": [
+                    "heavy metal",
+                    "doom metal"
+                ],
+                "Bands": [
+                    "Castle",
+                    "Lost Reverend & The Sinner Sons",
+                    "Black Sunday"
+                ],
+                "Url": "https://www.facebook.com/events/2102454213683830/"
             }
         ]
     },
@@ -5413,6 +5824,26 @@
                     "Witchbox"
                 ],
                 "Url": "https://www.kinkystar.com/nl/events/2027-01-21-ijzersterk-cancervo-it-witchbox-be"
+            },
+            {
+                "Date": "2027-01-30",
+                "Title": "Inferno Fest 2027 – dag 1",
+                "Venue": "De Vierde Zaal",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [],
+                "Url": "https://inferno-fest-2027.eventsquare.store"
+            },
+            {
+                "Date": "2027-01-31",
+                "Title": "Inferno Fest 2027 – dag 2",
+                "Venue": "De Vierde Zaal",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [],
+                "Url": "https://inferno-fest-2027.eventsquare.store"
             },
             {
                 "Date": "2027-03-26",
@@ -5717,6 +6148,20 @@
                 "Url": "https://www.vera-groningen.nl/events/greenleaf-2026/"
             },
             {
+                "Date": "2026-12-19",
+                "Title": "Harmony In Dissonance",
+                "Venue": "Het Viadukt",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Swerve",
+                    "Onhou",
+                    "We Are The Harvest"
+                ],
+                "Url": "https://www.facebook.com/events/1721726722839087/"
+            },
+            {
                 "Date": "2027-01-08",
                 "Title": "Metal Battle Voorronde 2027",
                 "Venue": "Simplon",
@@ -5851,6 +6296,29 @@
                     "Cyhra"
                 ],
                 "Url": "https://www.spotgroningen.nl/programma/kamelot/"
+            },
+            {
+                "Date": "2027-03-12",
+                "Venue": "Metalcafé De Witte Wolf",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Percecutory",
+                    "Konatus"
+                ],
+                "Url": "https://www.facebook.com/events/1647941833522128/"
+            },
+            {
+                "Date": "2027-03-13",
+                "Venue": "Vera",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Heideroosjes"
+                ],
+                "Url": "https://www.vera-groningen.nl/events/heideroosjes-2027/"
             },
             {
                 "Date": "2027-04-01",
@@ -6294,7 +6762,18 @@
         "City": "Hardenberg",
         "Latitude": "52.5717",
         "Longitude": "6.624",
-        "Gigs": []
+        "Gigs": [
+            {
+                "Date": "2027-01-30",
+                "Title": "Raise Your Horns",
+                "Venue": "Evenementenhal Hardenberg",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/2042526419701227/2152262155394319/"
+            }
+        ]
     },
     {
         "City": "Harderwijk",
@@ -6444,6 +6923,22 @@
                 "Url": "https://nieuwenor.nl/programma/2026/12/13/the-scratch"
             },
             {
+                "Date": "2026-12-19",
+                "Title": "Reverse The Flow & Friends",
+                "Venue": "Café Bluff",
+                "Genres": [
+                    "metalcore",
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Hang The Clown",
+                    "Rage Feeds Death",
+                    "The Promised Me Ponies",
+                    "Reverse The Flow"
+                ],
+                "Url": "https://www.facebook.com/events/1416373653896603/"
+            },
+            {
                 "Date": "2027-01-29",
                 "Title": "AC/DC tribute",
                 "Venue": "Nieuwe Nor",
@@ -6544,6 +7039,27 @@
                 ],
                 "Url": "https://nieuwenor.nl/programma/2027/05/22/ritual-the-dutch-ghost-experience",
                 "Tribute": true
+            }
+        ]
+    },
+    {
+        "City": "Helenaveen",
+        "Latitude": "51.3887",
+        "Longitude": "5.9178",
+        "Gigs": [
+            {
+                "Date": "2027-01-23",
+                "Title": "SESSIE X Metal-special",
+                "Venue": "De Gouden Helm",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Necrotesque",
+                    "Cambrian",
+                    "Severed Plague"
+                ],
+                "Url": "https://www.facebook.com/events/2112995912915172"
             }
         ]
     },
@@ -6699,6 +7215,17 @@
                     "Takida"
                 ],
                 "Url": "https://metropool.nl/agenda/ad-infinitum-takida"
+            },
+            {
+                "Date": "2027-01-16",
+                "Title": "Bands of Hades",
+                "Venue": "JC Cerberus",
+                "Genres": [
+                    "death metal",
+                    "thrash metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/3344433215946558"
             },
             {
                 "Date": "2027-01-30",
@@ -7138,6 +7665,16 @@
         "Longitude": "2.8761",
         "Gigs": [
             {
+                "Date": "2027-03-20",
+                "Title": "Fatal Fest",
+                "Venue": "Vortn Vis",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1942332123095127"
+            },
+            {
                 "Date": "2027-07-02",
                 "Title": "Ieper Hardcore Fest 2027 (dag 1)",
                 "Venue": "JOC Ieper",
@@ -7245,6 +7782,19 @@
                 "Url": "https://zik-zak.be/agenda/flotsam-jetsam-us-support-act/"
             },
             {
+                "Date": "2026-12-11",
+                "Venue": "Zik-Zak",
+                "Genres": [
+                    "black metal",
+                    "death metal"
+                ],
+                "Bands": [
+                    "Shaarghot",
+                    "Ghostdance"
+                ],
+                "Url": "https://zik-zak.be/agenda/shaarghot-fr-ghost-dance-en-live/"
+            },
+            {
                 "Date": "2026-12-12",
                 "Venue": "Zik-Zak",
                 "Genres": [
@@ -7306,6 +7856,27 @@
                 ],
                 "Bands": [],
                 "Url": "https://ukien.nl/agenda/cultureel-podium/kamper-sloopfest-2027/"
+            }
+        ]
+    },
+    {
+        "City": "Kapellen",
+        "Latitude": "51.3282",
+        "Longitude": "4.4352",
+        "Gigs": [
+            {
+                "Date": "2027-05-22",
+                "Title": "Harmony Metal Fest 2027",
+                "Venue": "Zaal Eskapade",
+                "Genres": [
+                    "symphonic metal",
+                    "power metal"
+                ],
+                "Bands": [
+                    "Alterium",
+                    "Night-I-Wish"
+                ],
+                "Url": "https://www.facebook.com/events/1076839635256265/"
             }
         ]
     },
@@ -7382,6 +7953,70 @@
         "Longitude": "3.2650",
         "Gigs": [
             {
+                "Date": "2026-12-09",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Nile",
+                    "Redsphere",
+                    "Intrepid",
+                    "Orecus"
+                ],
+                "Url": "https://www.facebook.com/events/1426216862945500/"
+            },
+            {
+                "Date": "2026-12-10",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "power metal",
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Mystic Prophecy",
+                    "Iron Savior",
+                    "Generation Steel"
+                ],
+                "Url": "https://www.facebook.com/events/26229783103328259/"
+            },
+            {
+                "Date": "2026-12-12",
+                "Title": "Ghost Division – Sabaton tribute",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "power metal"
+                ],
+                "Bands": [
+                    "Ghost Division"
+                ],
+                "Url": "https://www.facebook.com/events/927857479567940/",
+                "Tribute": true
+            },
+            {
+                "Date": "2026-12-15",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "black metal"
+                ],
+                "Bands": [
+                    "Arkona",
+                    "Seth",
+                    "The Great Old Ones"
+                ],
+                "Url": "https://www.facebook.com/events/28290123433974184/"
+            },
+            {
+                "Date": "2026-12-19",
+                "Title": "Unholy Alliance Fest III",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "black metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1226237249049322/"
+            },
+            {
                 "Date": "2027-01-16",
                 "Venue": "DVG Club",
                 "Genres": [
@@ -7396,6 +8031,43 @@
                 "Url": "https://hard-to-the-core.eventsquare.store/nl/5bude78ffftk/h7zi55eypbdb"
             },
             {
+                "Date": "2027-01-23",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Enemy Inside",
+                    "Halflives",
+                    "Maz Univerze"
+                ],
+                "Url": "https://www.facebook.com/events/1467315038750542/"
+            },
+            {
+                "Date": "2027-02-07",
+                "Venue": "Mosh",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Negative Approach",
+                    "Listed",
+                    "Kritiek"
+                ],
+                "Url": "https://www.facebook.com/events/1943466736827412"
+            },
+            {
+                "Date": "2027-02-10",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "power metal"
+                ],
+                "Bands": [
+                    "Serious Black"
+                ],
+                "Url": "https://www.facebook.com/events/1476700224258838/"
+            },
+            {
                 "Date": "2027-02-11",
                 "Venue": "DVG Club",
                 "Genres": [
@@ -7407,6 +8079,29 @@
                     "Morgarten"
                 ],
                 "Url": "https://svartsot-kortrijk.eventsquare.store/nl/bfcl1npjliow/zvdr8hxcogup"
+            },
+            {
+                "Date": "2027-02-15",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Wolf",
+                    "Fury"
+                ],
+                "Url": "https://www.facebook.com/events/1839897680532083/"
+            },
+            {
+                "Date": "2027-02-17",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Tim \"Ripper\" Owens"
+                ],
+                "Url": "https://www.facebook.com/events/1781783689795260/"
             },
             {
                 "Date": "2027-02-21",
@@ -7423,6 +8118,20 @@
                     "Dvrk"
                 ],
                 "Url": "https://shred-fest-kortrijk.eventsquare.store/nl/94twu1tbzsvg/8txwkxvwxnyd"
+            },
+            {
+                "Date": "2027-03-05",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "doom metal",
+                    "gothic metal"
+                ],
+                "Bands": [
+                    "Draconian",
+                    "Saturnus",
+                    "Ann My Guard"
+                ],
+                "Url": "https://www.facebook.com/events/1660996448409656/"
             },
             {
                 "Date": "2027-03-07",
@@ -7451,6 +8160,20 @@
                     "Devil's Henchmen"
                 ],
                 "Url": "https://www.facebook.com/events/1466741661862473/"
+            },
+            {
+                "Date": "2027-03-14",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "black metal",
+                    "doom metal"
+                ],
+                "Bands": [
+                    "Ellende",
+                    "Sunken",
+                    "Duir"
+                ],
+                "Url": "https://www.facebook.com/events/1008584454982775/"
             },
             {
                 "Date": "2027-03-20",
@@ -7489,6 +8212,19 @@
                     "Guttural Slug"
                 ],
                 "Url": "https://shop.ticket.monster/event/party-canon-internal-bleeding-guttural-slug-6ypp70"
+            },
+            {
+                "Date": "2027-04-11",
+                "Title": "Gothminister – We are all Demons 2027",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "gothic metal",
+                    "industrial metal"
+                ],
+                "Bands": [
+                    "Gothminister"
+                ],
+                "Url": "https://www.facebook.com/events/1089117184168993/"
             },
             {
                 "Date": "2027-04-30",
@@ -7690,6 +8426,20 @@
                     "Columbarium"
                 ],
                 "Url": "https://www.alcatraz.be/en/"
+            },
+            {
+                "Date": "2027-09-23",
+                "Title": "Britallica – Britney Spears metal tribute",
+                "Venue": "DVG Club",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Britallica",
+                    "Spinors"
+                ],
+                "Url": "https://www.facebook.com/events/847062828072995/",
+                "Tribute": true
             }
         ]
     },
@@ -7740,6 +8490,19 @@
                     "Nexion"
                 ],
                 "Url": "https://www.neushoorn.nl/events/panzerfaust"
+            },
+            {
+                "Date": "2026-12-11",
+                "Venue": "Neushoorn",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "R.C. Sullivan",
+                    "Nagusame",
+                    "Beyond Cruelty"
+                ],
+                "Url": "https://www.neushoorn.nl/events/r-c-sullivan-nagusame-beyond-cruelty"
             },
             {
                 "Date": "2026-12-18",
@@ -7836,6 +8599,18 @@
                 "Url": "https://debeatriks.nl/events/state-power-support/"
             },
             {
+                "Date": "2027-02-18",
+                "Venue": "Mukkes",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Smoulder",
+                    "Triumpher"
+                ],
+                "Url": "https://www.facebook.com/events/1522764053055686/"
+            },
+            {
                 "Date": "2027-02-19",
                 "Title": "The Tool Experience",
                 "Venue": "Neushoorn",
@@ -7896,6 +8671,19 @@
                     "Villagers of Ioannina City"
                 ],
                 "Url": "https://www.neushoorn.nl/events/villagers-of-ioannina-city"
+            },
+            {
+                "Date": "2027-04-08",
+                "Venue": "Mukkes",
+                "Genres": [
+                    "black metal",
+                    "death metal"
+                ],
+                "Bands": [
+                    "Spirit Possession",
+                    "Funeral Chant"
+                ],
+                "Url": "https://www.facebook.com/events/1137962999204506/"
             },
             {
                 "Date": "2027-04-10",
@@ -7997,6 +8785,18 @@
                     "Intercranial"
                 ],
                 "Url": "https://www.resistor.nl/programma/20261128-thecursemadeflesh"
+            },
+            {
+                "Date": "2026-12-10",
+                "Venue": "Rockcafé Lazaru's",
+                "Genres": [
+                    "death metal"
+                ],
+                "Bands": [
+                    "Funeral Whore",
+                    "Mancuerda"
+                ],
+                "Url": "https://www.facebook.com/events/1060154910317937/"
             },
             {
                 "Date": "2027-01-09",
@@ -8185,6 +8985,20 @@
         "Longitude": "5.5797",
         "Gigs": [
             {
+                "Date": "2026-12-12",
+                "Venue": "La Zone",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "Take It In Blood",
+                    "Escape Moldy",
+                    "Facewreck",
+                    "Failed Territory"
+                ],
+                "Url": "https://www.facebook.com/events/1614917443313307/"
+            },
+            {
                 "Date": "2026-12-19",
                 "Venue": "La Zone",
                 "Genres": [
@@ -8269,6 +9083,19 @@
                     "Stellar Circuits"
                 ],
                 "Url": "https://muziekgieterij.nl/event/evergrey-2026-12-12/"
+            },
+            {
+                "Date": "2026-12-27",
+                "Title": "De Kakkerlakke Kerstmatinee 2.0",
+                "Venue": "Muziekgieterij",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "De Kakkerlakke",
+                    "The Black Velcro Combo"
+                ],
+                "Url": "https://muziekgieterij.nl/event/de-kakkerlakke-kerstmatinee-2-0-2026-12-27/"
             },
             {
                 "Date": "2027-02-27",
@@ -8523,6 +9350,25 @@
         ]
     },
     {
+        "City": "Mechelen",
+        "Latitude": "51.0281",
+        "Longitude": "4.4803",
+        "Gigs": [
+            {
+                "Date": "2027-06-11",
+                "Title": "Darken The Moon XIX",
+                "Venue": "Cultuur Centrum Mechelen",
+                "Genres": [
+                    "doom metal"
+                ],
+                "Bands": [
+                    "Warning"
+                ],
+                "Url": "https://www.facebook.com/events/1112089581429161/"
+            }
+        ]
+    },
+    {
         "City": "Menaldum",
         "Latitude": "53.2157",
         "Longitude": "5.6665",
@@ -8593,6 +9439,27 @@
         ]
     },
     {
+        "City": "Middelharnis",
+        "Latitude": "51.7576",
+        "Longitude": "4.1656",
+        "Gigs": [
+            {
+                "Date": "2027-01-30",
+                "Title": "Symfo Metal Night",
+                "Venue": "Poppodium Jailhouse",
+                "Genres": [
+                    "symphonic metal"
+                ],
+                "Bands": [
+                    "Kingdom Divided",
+                    "Epinikion",
+                    "Pandora’s Key"
+                ],
+                "Url": "https://popstichtingjailhouse.nl/symfometalnight/"
+            }
+        ]
+    },
+    {
         "City": "Mol",
         "Latitude": "51.1919",
         "Longitude": "5.1166",
@@ -8614,6 +9481,25 @@
                     "No Kings Allowed"
                 ],
                 "Url": "https://www.goerarock.com/"
+            }
+        ]
+    },
+    {
+        "City": "Naaldwijk",
+        "Latitude": "51.9930",
+        "Longitude": "4.2074",
+        "Gigs": [
+            {
+                "Date": "2026-12-12",
+                "Venue": "Flatertheek",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Dreamscape Architect",
+                    "Bunch Of Maniacs"
+                ],
+                "Url": "https://www.facebook.com/events/1466570845600866/"
             }
         ]
     },
@@ -8689,6 +9575,20 @@
                     "Univar"
                 ],
                 "Url": "https://www.belvedere-namur.be/agenda/black-khaos-assault-2027.4"
+            },
+            {
+                "Date": "2027-04-10",
+                "Venue": "Belvédère",
+                "Genres": [
+                    "black metal",
+                    "thrash metal"
+                ],
+                "Bands": [
+                    "Power From Hell",
+                    "Devastator",
+                    "Nocturnal Witch"
+                ],
+                "Url": "https://www.facebook.com/events/2530406400784836/"
             }
         ]
     },
@@ -8840,6 +9740,21 @@
                     "The Ocean"
                 ],
                 "Url": "https://www.doornroosje.nl/event/the-ocean-3/"
+            },
+            {
+                "Date": "2027-01-29",
+                "Title": "Metalnight",
+                "Venue": "De Onderbroek",
+                "Genres": [
+                    "thrash metal",
+                    "death metal"
+                ],
+                "Bands": [
+                    "Dead Man's Walk",
+                    "Deadly Alliance",
+                    "Skaldgrim"
+                ],
+                "Url": "https://www.facebook.com/events/1157218620109965/"
             },
             {
                 "Date": "2027-02-03",
@@ -9072,6 +9987,19 @@
                 "Url": "https://deherbergommen.nl/evenementen/"
             },
             {
+                "Date": "2027-01-30",
+                "Title": "She Got Balls – AC/DC tribute",
+                "Venue": "Café Calluna",
+                "Genres": [
+                    "hard rock"
+                ],
+                "Bands": [
+                    "She Got Balls"
+                ],
+                "Url": "https://www.facebook.com/events/37688098287471406",
+                "Tribute": true
+            },
+            {
                 "Date": "2027-03-27",
                 "Venue": "Café Calluna",
                 "Genres": [
@@ -9082,6 +10010,24 @@
                 ],
                 "Url": "https://mijnetickets.shop/cafecalluna/f7a296f63e3a3",
                 "Tribute": true
+            },
+            {
+                "Date": "2027-05-08",
+                "Title": "Calluna Metalfest 2027",
+                "Venue": "Café Calluna",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Wiltondale",
+                    "Mismorium",
+                    "Martyr",
+                    "Sad Whisperings",
+                    "Damnation",
+                    "Skaldgrim",
+                    "Tirias Emotica"
+                ],
+                "Url": "https://www.facebook.com/events/4254567831426838"
             }
         ]
     },
@@ -9225,7 +10171,18 @@
         "City": "Papendrecht",
         "Latitude": "51.8317",
         "Longitude": "4.6875",
-        "Gigs": []
+        "Gigs": [
+            {
+                "Date": "2026-12-19",
+                "Title": "TrapAf Metal Meeting",
+                "Venue": "Café de Trap Af",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1382385887211779/"
+            }
+        ]
     },
     {
         "City": "Purmerend",
@@ -9576,6 +10533,16 @@
                 "Url": "https://baroeg.nl/productie/tales-from-the-punx-wolfbrigade/"
             },
             {
+                "Date": "2027-02-12",
+                "Title": "Wacken Open Air Metal Battle voorronde Zuid-Holland",
+                "Venue": "Baroeg",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://baroeg.nl/productie/wacken-open-air-metal-battle-voorronde-zuid-holland/"
+            },
+            {
                 "Date": "2027-02-19",
                 "Venue": "Baroeg",
                 "Genres": [
@@ -9669,6 +10636,17 @@
                     "Plainride"
                 ],
                 "Url": "https://baroeg.nl/productie/riffsniffer-presents-mondo-generator/"
+            },
+            {
+                "Date": "2027-06-16",
+                "Venue": "Baroeg",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Murderdolls"
+                ],
+                "Url": "https://baroeg.nl/productie/murderdolls/"
             },
             {
                 "Date": "2027-10-01",
@@ -9837,6 +10815,22 @@
                 "Tribute": true
             },
             {
+                "Date": "2027-03-26",
+                "Title": "A Medium for Accidents",
+                "Venue": "De Casino",
+                "Genres": [
+                    "sludge metal"
+                ],
+                "Bands": [
+                    "Walfang",
+                    "Bloed",
+                    "Lintworm",
+                    "Hond",
+                    "Stoelen&Banken"
+                ],
+                "Url": "https://www.facebook.com/events/1129463756565621"
+            },
+            {
                 "Date": "2027-04-01",
                 "Venue": "De Casino",
                 "Genres": [
@@ -9862,6 +10856,21 @@
                     "The Gloom In The Corner"
                 ],
                 "Url": "https://decasino.be/concert/suicide-silence/"
+            },
+            {
+                "Date": "2027-10-23",
+                "Venue": "De Casino",
+                "Genres": [
+                    "symphonic metal",
+                    "death metal",
+                    "black metal"
+                ],
+                "Bands": [
+                    "Septicflesh",
+                    "Old Man’s Child",
+                    "Hellripper"
+                ],
+                "Url": "https://decasino.be/concert/septic-flesh-old-mans-child"
             }
         ]
     },
@@ -10135,6 +11144,23 @@
                 ],
                 "Bands": [],
                 "Url": "https://www.poppodiumdepit.nl/productie/terneuzen-on-fire-3"
+            }
+        ]
+    },
+    {
+        "City": "Tienen",
+        "Latitude": "50.8075",
+        "Longitude": "4.9372",
+        "Gigs": [
+            {
+                "Date": "2027-03-07",
+                "Title": "Kennedy Metal Meeting",
+                "Venue": "Café Kennedy",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [],
+                "Url": "https://www.facebook.com/events/1943895076993909/"
             }
         ]
     },
@@ -10829,6 +11855,28 @@
         ]
     },
     {
+        "City": "Torhout",
+        "Latitude": "51.0588",
+        "Longitude": "3.0912",
+        "Gigs": [
+            {
+                "Date": "2027-01-30",
+                "Venue": "Place2Party",
+                "Genres": [
+                    "death metal",
+                    "metalcore"
+                ],
+                "Bands": [
+                    "Scarred Existence",
+                    "Coldborn",
+                    "Wryngd",
+                    "Grimville"
+                ],
+                "Url": "https://www.facebook.com/events/1352306743324152/"
+            }
+        ]
+    },
+    {
         "City": "Uden",
         "Latitude": "51.6606",
         "Longitude": "5.6194",
@@ -10850,6 +11898,20 @@
                     "Piece"
                 ],
                 "Url": "https://www.livepul.com/agenda/napalm-death/"
+            },
+            {
+                "Date": "2027-02-14",
+                "Venue": "De Pul",
+                "Genres": [
+                    "hardcore punk"
+                ],
+                "Bands": [
+                    "All For Nothing",
+                    "Exhale",
+                    "Undertone",
+                    "Provisional"
+                ],
+                "Url": "https://www.livepul.com/agenda/all-for-nothing-exhale/"
             },
             {
                 "Date": "2027-02-20",
@@ -11655,6 +12717,29 @@
                     "Doogie White"
                 ],
                 "Url": "https://www.spiritof66.be/agenda/agenda.php?month=1&year=2027"
+            },
+            {
+                "Date": "2027-02-22",
+                "Venue": "Spirit of 66",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Tim \"Ripper\" Owens"
+                ],
+                "Url": "https://www.facebook.com/events/1334019295597083/"
+            },
+            {
+                "Date": "2027-05-14",
+                "Title": "Absolva 15th Anniversary Tour",
+                "Venue": "Spirit of 66",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Absolva"
+                ],
+                "Url": "https://www.facebook.com/events/1325884619020671/"
             }
         ]
     },
@@ -12186,6 +13271,26 @@
         ]
     },
     {
+        "City": "Zaandam",
+        "Latitude": "52.4425",
+        "Longitude": "4.8299",
+        "Gigs": [
+            {
+                "Date": "2026-12-19",
+                "Title": "Heroes of Steel – Arising Rebellion release show",
+                "Venue": "Heroes Music Bar",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Arising Rebellion",
+                    "Selfmachine"
+                ],
+                "Url": "https://www.facebook.com/events/2426085034547262/"
+            }
+        ]
+    },
+    {
         "City": "Zaanstad",
         "Latitude": "52.4478",
         "Longitude": "4.8265",
@@ -12202,6 +13307,30 @@
                     "MOURN"
                 ],
                 "Url": "https://www.podiumdeflux.nl/event/gutslasher-deadspeak-mourn/"
+            }
+        ]
+    },
+    {
+        "City": "Zandhoven",
+        "Latitude": "51.2148",
+        "Longitude": "4.6595",
+        "Gigs": [
+            {
+                "Date": "2027-04-17",
+                "Title": "Zandhoven Metalfest",
+                "Venue": "Chirolokalen Zandhoven",
+                "Genres": [
+                    "heavy metal"
+                ],
+                "Bands": [
+                    "Fatal Move",
+                    "Johnny Unstoppable",
+                    "Becoming A.D.",
+                    "Titans",
+                    "Tied Up",
+                    "Delinquency"
+                ],
+                "Url": "https://www.facebook.com/events/1459062982996791"
             }
         ]
     },
