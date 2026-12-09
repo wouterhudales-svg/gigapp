@@ -8505,6 +8505,20 @@
                 ],
                 "Url": "https://www.shoottothrillagency.com/agenda",
                 "Tribute": true
+            },
+            {
+                "Date": "2027-06-26",
+                "Title": "Masters of Thrash Fest",
+                "Venue": "Metal Church",
+                "Genres": [
+                    "thrash metal"
+                ],
+                "Bands": [
+                    "Grindpad",
+                    "Razorblade Messiah",
+                    "Headless Hunter"
+                ],
+                "Url": "https://www.facebook.com/events/1166544042878488/"
             }
         ]
     },
