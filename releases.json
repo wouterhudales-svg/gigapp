@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-10",
  "releases": [
   {
    "id": "burial-remains-sacramental",
@@ -13,7 +13,8 @@
    "label": "Into It Records",
    "note": "Vier nummers: twee nieuwe studiotracks, een Exumer-cover en een live-opname uit Baroeg, Rotterdam.",
    "source_url": "https://burialremainsofficial.bandcamp.com/album/sacramental-ep",
-   "cover_url": "https://f4.bcbits.com/img/a3974477576_10.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a3974477576_10.jpg",
+   "bandcamp_url": "https://burialremainsofficial.bandcamp.com/album/sacramental-ep"
   },
   {
    "id": "veenlijk-waar-alle-hoop-verzuipt",
@@ -27,7 +28,8 @@
    "label": "Void Wanderer Productions",
    "note": "Debuutalbum, negen nummers; titelsingle 'Waar Alle Hoop Verzuipt' is op 3 dec uitgekomen.",
    "source_url": "https://voidwandererproductions.bandcamp.com/album/waar-alle-hoop-verzuipt",
-   "cover_url": "https://f4.bcbits.com/img/a3026070565_5.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a3026070565_5.jpg",
+   "bandcamp_url": "https://voidwandererproductions.bandcamp.com/album/waar-alle-hoop-verzuipt"
   },
   {
    "id": "acid-attack-aftermath",
@@ -54,7 +56,8 @@
    "label": "Swarte Yssel Records",
    "note": "Tweede EP van het Zwolse duo; zes nummers; tweede single 'Tunnelboor' is op 4 dec uitgekomen.",
    "source_url": "https://kronosmortusnews.com/2026/11/15/weerzin-zwijnenbestijger-new-ep-single-2026/",
-   "cover_url": "https://f4.bcbits.com/img/a4001040120_10.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a4001040120_10.jpg",
+   "bandcamp_url": "https://weerzin.bandcamp.com/album/zwijnenbestijger"
   },
   {
    "id": "hauntshade-dust",
@@ -121,7 +124,8 @@
    "label": "Napalm Records",
    "note": "Conceptalbum, vijftien nummers.",
    "source_url": "https://napalmrecords.com/english/charlotte-wessels-mute-swan-empire-digisleeve-cd.html",
-   "cover_url": "https://f4.bcbits.com/img/a2008258695_10.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a2008258695_10.jpg",
+   "bandcamp_url": "https://charlottewessels.bandcamp.com/album/mute-swan-empire"
   },
   {
    "id": "braces-the-flood-swallows-everything",
@@ -173,7 +177,9 @@
    "genre": "Thrash metal",
    "label": "Napalm Records",
    "note": "Eerste album met gitarist Ruud Strijbosch; opvolger van 'The Poison Chalice' (2023).",
-   "source_url": "https://www.metal1.info/metal-news/legion-of-the-damned-kuendigen-defiant-resurrection-an/"
+   "source_url": "https://www.metal1.info/metal-news/legion-of-the-damned-kuendigen-defiant-resurrection-an/",
+   "cover_url": "https://f4.bcbits.com/img/a4176471978_10.jpg",
+   "bandcamp_url": "https://legionofthedamned.bandcamp.com/album/defiant-resurrection"
   },
   {
    "id": "within-temptation-through-fire-ashes",
@@ -226,7 +232,8 @@
    "label": "Chronos Defied",
    "note": "Tweede album, acht nummers over de wereld van RuneScape; vinyl via Poisonous Sorcery.",
    "source_url": "https://chronosdefied.bandcamp.com/album/fates-of-gielinor",
-   "cover_url": "https://f4.bcbits.com/img/a4072981539_10.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a4072981539_10.jpg",
+   "bandcamp_url": "https://chronosdefied.bandcamp.com/album/fates-of-gielinor"
   },
   {
    "id": "state-chaos-the-reckoning",
@@ -266,7 +273,9 @@
    "genre": "Symfonische / alternatieve metal",
    "label": "Napalm Records",
    "note": "Tweede single van 'Mute Swan Empire' (album 5 feb 2027).",
-   "source_url": "https://litehouse.media/2026/12/03/charlotte-wessels-the-obsession-releases-second-single-weeping-madonna-video/"
+   "source_url": "https://litehouse.media/2026/12/03/charlotte-wessels-the-obsession-releases-second-single-weeping-madonna-video/",
+   "cover_url": "https://f4.bcbits.com/img/a2008258695_10.jpg",
+   "bandcamp_url": "https://charlottewessels.bandcamp.com/track/weeping-madonna"
   },
   {
    "id": "narcolepsy-rise",
@@ -281,7 +290,8 @@
    "note": "Debuut-EP van het Haagse trio, vijf nummers.",
    "source_url": "https://narcolepsythrash.bandcamp.com/album/rise",
    "cover_url": "https://f4.bcbits.com/img/a0959821493_10.jpg",
-   "spotify_url": "https://open.spotify.com/track/1U42tfdc125LRebEcTckgD"
+   "spotify_url": "https://open.spotify.com/track/1U42tfdc125LRebEcTckgD",
+   "bandcamp_url": "https://narcolepsythrash.bandcamp.com/album/rise"
   },
   {
    "id": "black-powder-parlay-the-progenitor",
@@ -296,7 +306,8 @@
    "note": "Met draailier en viool; productie door David Luiten (Inferum).",
    "source_url": "https://blackpowderparlay.bandcamp.com/track/the-progenitor",
    "cover_url": "https://f4.bcbits.com/img/a1909921610_10.jpg",
-   "spotify_url": "https://open.spotify.com/track/7iFh8b5CFl6o9LKvfjfcVW"
+   "spotify_url": "https://open.spotify.com/track/7iFh8b5CFl6o9LKvfjfcVW",
+   "bandcamp_url": "https://blackpowderparlay.bandcamp.com/track/the-progenitor"
   },
   {
    "id": "despiritualized-compassion",
@@ -310,7 +321,8 @@
    "label": "Eigen beheer",
    "note": "Debuutalbum, vier nummers; Nederlandstalige teksten.",
    "source_url": "https://despiritualized.bandcamp.com/album/compassion",
-   "cover_url": "https://f4.bcbits.com/img/a0281878273_10.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a0281878273_10.jpg",
+   "bandcamp_url": "https://despiritualized.bandcamp.com/album/compassion"
   },
   {
    "id": "eeuwig-older-than-fire-and-prayer",
@@ -325,7 +337,8 @@
    "note": "Debuutalbum, tien nummers; opgenomen in Valburg.",
    "source_url": "https://fda-records.com/en/eeuwig-nl-older-than-fire-and-prayer-cd-27-11-26.html",
    "cover_url": "https://f4.bcbits.com/img/a3874828659_10.jpg",
-   "spotify_url": "https://open.spotify.com/track/1xTQEqT7c7nMUF5DJUJ2k9"
+   "spotify_url": "https://open.spotify.com/track/1xTQEqT7c7nMUF5DJUJ2k9",
+   "bandcamp_url": "https://eeuwig.bandcamp.com/album/older-than-fire-and-prayer"
   },
   {
    "id": "floor-jansen-reversed-polarity",
@@ -370,7 +383,8 @@
    "note": "Debuutalbum van het Groningse project van Michel Jonker. Datum volgens Aardschok-lijst; single 'Bonedust' is al uit.",
    "source_url": "https://aardschok.com/2026/10/verwacht-vanaf-november-2026/",
    "cover_url": "https://f4.bcbits.com/img/a4091642327_10.jpg",
-   "spotify_url": "https://open.spotify.com/album/5UDuS9SWF95OW5ygnGzKCb"
+   "spotify_url": "https://open.spotify.com/album/5UDuS9SWF95OW5ygnGzKCb",
+   "bandcamp_url": "https://savagedeathmetal.bandcamp.com/album/malignant-reveries"
   },
   {
    "id": "spartan-socrates",
@@ -399,7 +413,8 @@
    "label": "Eigen beheer",
    "note": "Debuut, twaalf nummers; band uit Arnhem.",
    "source_url": "https://idioteq.com/dutch-blackened-grindcore-band-spit-for-the-masses/",
-   "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2bf834893669e08e3c753ef"
+   "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2bf834893669e08e3c753ef",
+   "bandcamp_url": "https://spitforthemasses.bandcamp.com/album/mind-body-disconnect"
   },
   {
    "id": "torn-from-oblivion-icarus",
@@ -487,7 +502,8 @@
    "note": "Vijfde album, acht nummers. Bandcamp vermeldt Nederland; Rockportaal schrijft dat de band inmiddels ook vanuit de VS opereert. Sommige winkels noemen 15 nov, Bandcamp 20 nov.",
    "source_url": "https://black0pegasus.bandcamp.com/album/noctis-monstrum",
    "cover_url": "https://f4.bcbits.com/img/a0103157668_10.jpg",
-   "spotify_url": "https://open.spotify.com/album/7dS8kirzGvSb4dHBWfZ5r1"
+   "spotify_url": "https://open.spotify.com/album/7dS8kirzGvSb4dHBWfZ5r1",
+   "bandcamp_url": "https://black0pegasus.bandcamp.com/album/noctis-monstrum"
   },
   {
    "id": "within-temptation-through-fire-ashes-feat-s10",
@@ -516,7 +532,8 @@
    "label": "Pest Records",
    "note": "Debuutalbum, tien nummers; fysiek en via Bandcamp.",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek462026",
-   "cover_url": "https://f4.bcbits.com/img/a0934941066_10.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a0934941066_10.jpg",
+   "bandcamp_url": "https://anomicband.bandcamp.com/album/the-spiders-code"
   },
   {
    "id": "cervus-axis",
@@ -531,7 +548,8 @@
    "note": "Grensgeval: schuurt tegen de metal aan.",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek462026",
    "cover_url": "https://f4.bcbits.com/img/a2320488627_10.jpg",
-   "spotify_url": "https://open.spotify.com/album/5srwrK2OZxNFMsGutdXry8"
+   "spotify_url": "https://open.spotify.com/album/5srwrK2OZxNFMsGutdXry8",
+   "bandcamp_url": "https://cervustheband.bandcamp.com/album/axis"
   },
   {
    "id": "closed-grip-reign-to-ruin",
@@ -590,7 +608,8 @@
    "note": "Nieuw opgenomen versie van een demotrack, voorbode van het debuutalbum op 27 nov. Officiële titel is Mukoda's Dream (MetalFromNL schreef Mudoka).",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek462026",
    "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d6264bc405e961b0440c8b12",
-   "spotify_url": "https://open.spotify.com/track/2Ewabkrmhy2npIYAuDs4oA"
+   "spotify_url": "https://open.spotify.com/track/2Ewabkrmhy2npIYAuDs4oA",
+   "bandcamp_url": "https://spitforthemasses.bandcamp.com/track/mukodas-dream-3"
   },
   {
    "id": "unlocked-madman-doctor",
@@ -635,7 +654,8 @@
    "note": "Zevende album, Nederlandstalige teksten; releasefeest in Groesbeek.",
    "source_url": "https://aardschok.com/2026/10/verwacht-vanaf-november-2026/",
    "cover_url": "https://f4.bcbits.com/img/a2286131839_10.jpg",
-   "spotify_url": "https://open.spotify.com/album/14HucSfY2pAticAxpi3sOe"
+   "spotify_url": "https://open.spotify.com/album/14HucSfY2pAticAxpi3sOe",
+   "bandcamp_url": "https://asgrauw.bandcamp.com/album/solips"
   },
   {
    "id": "braces-bloodline-feat-sugar-spine",
@@ -650,7 +670,8 @@
    "note": "Eerste single van de EP 'The Flood Swallows Everything'.",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek462026",
    "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d2b2b0b5860733372c64e296",
-   "spotify_url": "https://open.spotify.com/track/7wlRF5vHF6xrAyIGddqEMW"
+   "spotify_url": "https://open.spotify.com/track/7wlRF5vHF6xrAyIGddqEMW",
+   "bandcamp_url": "https://braces.bandcamp.com/track/bloodline-ft-sugar-spine"
   },
   {
    "id": "collide-down-the-drain",
@@ -680,7 +701,8 @@
    "note": "Solo-project; zes nummers, ca. 46 minuten.",
    "source_url": "https://www.promos.againstpr.com/dutch-atmospheric-black-metal-project-beenkerver-set-new-album-doodlot-for-november-6th-via-vendetta-records/",
    "cover_url": "https://f4.bcbits.com/img/a1080254491_10.jpg",
-   "spotify_url": "https://open.spotify.com/album/33BfNSZ4QkHK7P3e3dQ3Mg"
+   "spotify_url": "https://open.spotify.com/album/33BfNSZ4QkHK7P3e3dQ3Mg",
+   "bandcamp_url": "https://beenkerver.bandcamp.com/album/doodlot"
   },
   {
    "id": "diggeth-intrinity",
@@ -710,7 +732,8 @@
    "note": "NL/SK-bezetting (Rotterdam/Bratislava). Releaseshow in Baroeg, Rotterdam.",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek452026",
    "cover_url": "https://f4.bcbits.com/img/a3544981171_10.jpg",
-   "spotify_url": "https://open.spotify.com/album/2Zt1wxohrzFTAUqqFzYQ3o"
+   "spotify_url": "https://open.spotify.com/album/2Zt1wxohrzFTAUqqFzYQ3o",
+   "bandcamp_url": "https://distantofficial.bandcamp.com/album/into-despair-24-bit-hd-audio-2"
   },
   {
    "id": "nagusame-i-want-to-leave",
@@ -725,7 +748,8 @@
    "note": "Debuut-EP uit Groningen; grensgeval (eerder hardcore dan metal).",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek452026",
    "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027e4fc8d407609e4d16e8dc89",
-   "spotify_url": "https://open.spotify.com/track/028g3zth007B4kvCg3Lgfk"
+   "spotify_url": "https://open.spotify.com/track/028g3zth007B4kvCg3Lgfk",
+   "bandcamp_url": "https://nagusame.bandcamp.com/album/i-want-to-leave"
   },
   {
    "id": "polderhaat-klaagliederen",
@@ -739,7 +763,8 @@
    "label": "I, Voidhanger Records",
    "note": "Debuut van het duo uit de regio Amsterdam; vijf nummers (Zware Metalen: 85/100).",
    "source_url": "https://zwaremetalen.com/albumrecensies/polderhaat-klaagliederen",
-   "cover_url": "https://f4.bcbits.com/img/a1102824598_10.jpg"
+   "cover_url": "https://f4.bcbits.com/img/a1102824598_10.jpg",
+   "bandcamp_url": "https://i-voidhangerrecords.bandcamp.com/album/klaagliederen"
   },
   {
    "id": "charlotte-wessels-incubus",
@@ -754,7 +779,8 @@
    "note": "Single van het soloalbum 'Mute Swan Empire' (5 feb 2027); terug naar de metalroots.",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek452026",
    "cover_url": "https://f4.bcbits.com/img/a2008258695_10.jpg",
-   "spotify_url": "https://open.spotify.com/track/2FAUnXgxTqy6A84wN1KYNw"
+   "spotify_url": "https://open.spotify.com/track/2FAUnXgxTqy6A84wN1KYNw",
+   "bandcamp_url": "https://charlottewessels.bandcamp.com/track/incubus"
   },
   {
    "id": "klaiton-a-celebration-of-pain",
@@ -769,7 +795,8 @@
    "note": "Zes nummers; Zeeuwse undergroundband (NL/BE genoemd).",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek452026",
    "cover_url": "https://f4.bcbits.com/img/a2083411472_10.jpg",
-   "spotify_url": "https://open.spotify.com/album/6PTFptNIJECQ1V9Nq8k4fp"
+   "spotify_url": "https://open.spotify.com/album/6PTFptNIJECQ1V9Nq8k4fp",
+   "bandcamp_url": "https://klaiton.bandcamp.com/album/a-celebration-of-pain"
   }
  ]
 }
