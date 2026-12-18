@@ -255,6 +255,20 @@
    "source_url": "https://blabbermouth.net/news/within-temptation-releases-brand-new-single-through-fire-ashes-featuring-dutch-singer-s10"
   },
   {
+   "id": "gazzoleen-for-the-green-and-the-great-white",
+   "band": "Gazzoleen",
+   "title": "For the Green and the Great White",
+   "type": "album",
+   "country": "BE",
+   "date": null,
+   "date_text": "mei 2027, exacte datum onbekend",
+   "status": "upcoming",
+   "genre": "Nu metal",
+   "label": "Polderrecords",
+   "note": "Tweede album van de Limburgse nu-metalband, twaalf nieuwe nummers; verschijnt digitaal, op vinyl en cd. Eerste single 'BLNT' is op 4 dec 2026 uitgekomen.",
+   "source_url": "https://gazzoleen.bandcamp.com/track/blnt"
+  },
+  {
    "id": "asphyx-nieuw-album-titel-onbekend",
    "band": "Asphyx",
    "title": "Nieuw album (titel onbekend)",
@@ -605,6 +619,22 @@
    "bandcamp_url": "https://gazzoleen.bandcamp.com/track/blnt"
   },
   {
+   "id": "amenra-wil-niet-dat-je-weggaat",
+   "band": "Amenra",
+   "title": "Wil Niet Dat Je Weggaat",
+   "type": "single",
+   "country": "BE",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Post-metal, Doom metal",
+   "label": null,
+   "note": "Cover van de Clouseau-hit uit 1989; de Nederlandstalige versie verscheen vooral via YouTube (livevideo uit de AB), de Engelstalige versie 'Don't Want You To Go' staat op Bandcamp.",
+   "source_url": "https://www.newsy-today.com/amenra-releases-studio-cover-of-clouseau-hit-wil-niet-dat-je-weggaat/",
+   "cover_url": "https://f4.bcbits.com/img/a2037712422_10.jpg",
+   "bandcamp_url": "https://amenra.bandcamp.com/track/amenra-dont-want-you-to-go-written-by-clouseau"
+  },
+  {
    "id": "charlotte-wessels-the-obsession-weeping-madonna",
    "band": "Charlotte Wessels (The Obsession)",
    "title": "Weeping Madonna",
@@ -670,6 +700,22 @@
    "source_url": "https://ingloriouscastar.bandcamp.com/album/ep-2026",
    "cover_url": "https://f4.bcbits.com/img/a4228948017_5.jpg",
    "bandcamp_url": "https://ingloriouscastar.bandcamp.com/album/ep-2026"
+  },
+  {
+   "id": "green-crow-collective-lobotomie",
+   "band": "Green Crow Collective",
+   "title": "Lobotomie",
+   "type": "single",
+   "country": "BE",
+   "date": "2026-12-01",
+   "date_text": "1 dec 2026",
+   "status": "released",
+   "genre": "Punk",
+   "label": "Wagonmaniac Music",
+   "note": "Derde single van de Gentse band; titeltrack van het gelijknamige album dat op 4 mrt 2027 verschijnt. Punk/rock, geen metal.",
+   "source_url": "https://luminousdash.be/singles/green-crow-collective-lobotomie/",
+   "cover_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02532d2218879e497703678b5a",
+   "spotify_url": "https://open.spotify.com/album/0fYSa8LCNG2tDzUg4E9rIs"
   },
   {
    "id": "narcolepsy-rise",
@@ -887,6 +933,22 @@
    "bandcamp_url": "https://voidwandererproductions.bandcamp.com/album/empires-of-ash"
   },
   {
+   "id": "lord-volture-will-to-power-remaster",
+   "band": "Lord Volture",
+   "title": "Will to Power (Remaster)",
+   "type": "album",
+   "country": "NL",
+   "date": "2026-11-26",
+   "date_text": "26 nov 2026",
+   "status": "released",
+   "genre": "Heavy metal",
+   "label": null,
+   "note": "Geremasterde heruitgave van het derde album uit 2014, met nieuwe artwork en voor het eerst op vinyl; de cd bevat vier live-bonustracks van L1 Radio.",
+   "source_url": "https://frontview-magazine.be/en/article/lord-volture-whats-changed-on-the-2026-remaster-of-will-to-power",
+   "cover_url": "https://f4.bcbits.com/img/a0162956539_5.jpg",
+   "bandcamp_url": "https://lordvolture.bandcamp.com/album/will-to-power-remaster"
+  },
+  {
    "id": "acid-attack-messenger-of-death",
    "band": "Acid Attack",
    "title": "Messenger of Death",
@@ -1032,6 +1094,23 @@
    "source_url": "https://blabbermouth.net/news/within-temptation-releases-brand-new-single-through-fire-ashes-featuring-dutch-singer-s10",
    "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c7c86c41741115550c353fae",
    "spotify_url": "https://open.spotify.com/track/6zXOb0twqoNTKfhckpzvjj"
+  },
+  {
+   "id": "vagevuur-vagevuur",
+   "band": "Vagevuur",
+   "title": "Vagevuur",
+   "type": "album",
+   "country": "BE",
+   "date": "2026-10-24",
+   "date_text": "24 okt 2026",
+   "status": "released",
+   "genre": "Post-metal, Doom metal",
+   "label": "Eigen beheer",
+   "note": "Gelijknamig debuutalbum van de Vlaamse post-metalband uit de regio Gent, zeven nummers, Nederlandstalige teksten.",
+   "source_url": "https://zwaremetalen.com/albumrecensies/vagevuur-vagevuur",
+   "cover_url": "https://f4.bcbits.com/img/a0887535482_10.jpg",
+   "spotify_url": "https://open.spotify.com/album/4CqA2rjZ0qqYU8c8cB0HuO",
+   "bandcamp_url": "https://vagevuur.bandcamp.com/album/vagevuur"
   }
  ]
 }
