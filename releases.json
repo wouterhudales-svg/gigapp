@@ -588,6 +588,23 @@
    "bandcamp_url": "https://curselifter.bandcamp.com/album/beyond-repair"
   },
   {
+   "id": "gazzoleen-blnt",
+   "band": "Gazzoleen",
+   "title": "BLNT",
+   "type": "single",
+   "country": "BE",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Nu metal",
+   "label": "Polderrecords",
+   "note": "Eerste single van het tweede album van de Belgische nu-metalband uit Limburg; het album verschijnt in 2027.",
+   "source_url": "https://gazzoleen.bandcamp.com/track/blnt",
+   "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028b2c24c0e318686be1dae130",
+   "spotify_url": "https://open.spotify.com/track/5AmMNdn5ZYsJV59O1oqmcG",
+   "bandcamp_url": "https://gazzoleen.bandcamp.com/track/blnt"
+  },
+  {
    "id": "charlotte-wessels-the-obsession-weeping-madonna",
    "band": "Charlotte Wessels (The Obsession)",
    "title": "Weeping Madonna",
