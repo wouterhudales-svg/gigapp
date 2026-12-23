@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "releases": [
   {
    "id": "weerzin-zwijnenbestijger",
@@ -225,6 +225,20 @@
    "source_url": "https://www.rockfreaks.net/news/58951"
   },
   {
+   "id": "saxon-gods-of-thunder",
+   "band": "Saxon",
+   "title": "Gods Of Thunder",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-01-22",
+   "date_text": "22 jan 2027",
+   "status": "upcoming",
+   "genre": "Heavy metal",
+   "label": "Silver Lining Music",
+   "note": "25e studioalbum van de NWOBHM-legendes uit Barnsley; titelsong over Keltische mythologie, gemixt door Andy Sneap.",
+   "source_url": "https://blabbermouth.net/news/saxon-announces-25th-studio-album-gods-of-thunder-shares-title-track"
+  },
+  {
    "id": "grin-fuller",
    "band": "Grin",
    "title": "Fuller",
@@ -286,6 +300,36 @@
    "source_url": "https://heavypsychsounds.com/epk/hps418NSWE/",
    "cover_url": "https://f4.bcbits.com/img/a0389100382_5.jpg",
    "bandcamp_url": "https://wyattdoom.bandcamp.com/album/armour-of-surrender"
+  },
+  {
+   "id": "memoriam-endgame",
+   "band": "Memoriam",
+   "title": "Endgame",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-01-29",
+   "date_text": "29 jan 2027",
+   "status": "upcoming",
+   "genre": "Death metal",
+   "label": "Reaper Entertainment",
+   "note": "Zesde en laatste album van de Birminghamse deathmetalband met ex-Bolt Thrower-zanger Karl Willetts; derde single 'March Of Time' kwam uit op 19 dec.",
+   "source_url": "https://blabbermouth.net/news/memoriam-featuring-former-members-bolt-thrower-and-cerebral-fix-to-release-final-album-endgame"
+  },
+  {
+   "id": "iron-altar-from-the-bones-of-the-earth",
+   "band": "Iron Altar",
+   "title": "From The Bones Of The Earth",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-01-29",
+   "date_text": "29 jan 2027",
+   "status": "upcoming",
+   "genre": "Death metal, Hardcore",
+   "label": "Road To Masochist",
+   "note": "Derde album van het Edinburghse vijftal; mix van death metal, sludge en metallic hardcore, opgenomen bij Joe Clayton (No Studio, Manchester).",
+   "source_url": "https://metalkaoz.com/metal-news/33145-iron-altar-streaming-psychosis-single",
+   "bandcamp_url": "https://ironaltar.bandcamp.com/album/from-the-bones-of-the-earth",
+   "cover_url": "https://f4.bcbits.com/img/a3363893551_10.jpg"
   },
   {
    "id": "charlotte-wessels-the-obsession-mute-swan-empire",
@@ -406,6 +450,51 @@
    "source_url": "https://www.suffermagazine.com/news/inferum-announces-new-studio-album-adversity-for-march-5-2027-unleash-music-video-for-first-single-gemini/"
   },
   {
+   "id": "tesseract-arc-one-obscura",
+   "band": "TesseracT",
+   "title": "ARC_ONE: Obscura",
+   "type": "ep",
+   "country": "GB",
+   "date": "2027-03-05",
+   "date_text": "5 mrt 2027",
+   "status": "upcoming",
+   "genre": "Progressive metal",
+   "label": "Nuclear Blast",
+   "note": "EP van drie nummers en eerste release op Nuclear Blast; begin van een groter multimediaproject. Single 'Crucible' is al uit.",
+   "source_url": "https://www.kerrang.com/tesseract-announce-new-ep-arc-one-obscura-and-unveil-single-crucible",
+   "cover_url": "https://i.scdn.co/image/ab67616d00001e02e80d5e55a1897475ebebfaef"
+  },
+  {
+   "id": "bruce-dickinson-psychogod",
+   "band": "Bruce Dickinson",
+   "title": "PsychoGod",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-03-12",
+   "date_text": "12 mrt 2027",
+   "status": "upcoming",
+   "genre": "Heavy metal",
+   "label": "BMG",
+   "note": "Achtste soloalbum van de Iron Maiden-zanger; eerste single 'Speaking In Tongues' is al uit.",
+   "source_url": "https://allmusicmagazine.com/bruce-dickinson-new-studio/",
+   "cover_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028caa3a8767a9a62ec39d207b"
+  },
+  {
+   "id": "bullet-for-my-valentine-social-apocalypse",
+   "band": "Bullet For My Valentine",
+   "title": "Social Apocalypse",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-03-19",
+   "date_text": "19 mrt 2027",
+   "status": "upcoming",
+   "genre": "Metalcore, Heavy metal",
+   "label": "Spinefarm Records",
+   "note": "Achtste album en eerste sinds 2021 van de Welshe band; geproduceerd door Carl Bown.",
+   "source_url": "https://live-metal.com/2026/09/24/bullet-for-my-valentine-to-release-eighth-album-social-apocalypse-on-march-19-2027/",
+   "cover_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a8c1a0af5ce296e9ea9e74b7"
+  },
+  {
    "id": "delain-lyra",
    "band": "Delain",
    "title": "Lyra",
@@ -518,6 +607,34 @@
    "label": null,
    "note": "Negende studioalbum; titeltrack met S10 is al uit.",
    "source_url": "https://blabbermouth.net/news/within-temptation-releases-brand-new-single-through-fire-ashes-featuring-dutch-singer-s10"
+  },
+  {
+   "id": "gallows-chaos-rot",
+   "band": "Gallows",
+   "title": "CHAOS / ROT",
+   "type": "single",
+   "country": "GB",
+   "date": "2026-12-21",
+   "date_text": "21 dec 2026",
+   "status": "released",
+   "genre": "Hardcore punk",
+   "label": "Venn Records",
+   "note": "Eerste nieuwe muziek in 15 jaar met teruggekeerde frontman Frank Carter; twee singles, ook op 7-inch. Comebackshow 17 mrt 2027 in O2 Academy Brixton.",
+   "source_url": "https://1073wsjy.com/2026/12/22/gallows-reunite-with-frank-carter-and-release-two-new-singles/"
+  },
+  {
+   "id": "memoriam-march-of-time",
+   "band": "Memoriam",
+   "title": "March Of Time",
+   "type": "single",
+   "country": "GB",
+   "date": "2026-12-19",
+   "date_text": "19 dec 2026",
+   "status": "released",
+   "genre": "Death metal",
+   "label": "Reaper Entertainment",
+   "note": "Derde single van het laatste album 'Endgame' (29 jan 2027).",
+   "source_url": "https://distortedsoundmag.com/memoriam-release-new-song-march-of-time/"
   },
   {
    "id": "acid-attack-aftermath",
@@ -691,6 +808,22 @@
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek512026",
    "cover_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cb9e8306d311e5b0c11923ee",
    "spotify_url": "https://open.spotify.com/album/3cX8rciBiMBtDohXqMUvKX"
+  },
+  {
+   "id": "iron-altar-psychosis",
+   "band": "Iron Altar",
+   "title": "Psychosis",
+   "type": "single",
+   "country": "GB",
+   "date": "2026-12-14",
+   "date_text": "14 dec 2026",
+   "status": "released",
+   "genre": "Death metal, Hardcore",
+   "label": "Road To Masochist",
+   "note": "Single van het komende album 'From The Bones Of The Earth' (29 jan 2027).",
+   "source_url": "https://www.decibelmagazine.com/2026/12/14/track-premiere-iron-altar-psychosis/",
+   "bandcamp_url": "https://ironaltar.bandcamp.com/track/psychosis",
+   "cover_url": "https://f4.bcbits.com/img/a3363893551_10.jpg"
   },
   {
    "id": "arising-rebellion-head-of-the-snake",
@@ -1391,40 +1524,6 @@
    "source_url": "https://oerheks.bandcamp.com/album/de-stroom",
    "cover_url": "https://f4.bcbits.com/img/a3182822505_5.jpg",
    "bandcamp_url": "https://oerheks.bandcamp.com/album/de-stroom"
-  },
-  {
-   "id": "black-pegasus-noctis-monstrum",
-   "band": "Black Pegasus",
-   "title": "Noctis Monstrum",
-   "type": "album",
-   "country": "NL",
-   "date": "2026-11-20",
-   "date_text": "20 nov 2026",
-   "status": "released",
-   "genre": "Black metal, Deathcore",
-   "label": null,
-   "note": "Vijfde album, acht nummers. Bandcamp vermeldt Nederland; Rockportaal schrijft dat de band inmiddels ook vanuit de VS opereert. Sommige winkels noemen 15 nov, Bandcamp 20 nov.",
-   "source_url": "https://black0pegasus.bandcamp.com/album/noctis-monstrum",
-   "cover_url": "https://f4.bcbits.com/img/a0103157668_10.jpg",
-   "spotify_url": "https://open.spotify.com/album/7dS8kirzGvSb4dHBWfZ5r1",
-   "bandcamp_url": "https://black0pegasus.bandcamp.com/album/noctis-monstrum"
-  },
-  {
-   "id": "traels-a-study-of-absence",
-   "band": "Traels",
-   "title": "A Study Of Absence",
-   "type": "album",
-   "country": "BE",
-   "date": "2026-11-20",
-   "date_text": "20 nov 2026",
-   "status": "released",
-   "genre": "Progressive metal",
-   "label": "Polderrecords",
-   "note": "Tweede album van de progressieve postmetalband uit Bredene.",
-   "source_url": "https://traels.bandcamp.com/album/a-study-of-absence",
-   "cover_url": "https://f4.bcbits.com/img/a3799613286_5.jpg",
-   "spotify_url": "https://open.spotify.com/album/6ZrFj1dyy9QIyhEG7MyVpc",
-   "bandcamp_url": "https://traels.bandcamp.com/album/a-study-of-absence"
   }
  ]
 }
