@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "releases": [
   {
-   "id": "weerzin-zwijnenbestijger",
-   "band": "Weerzin",
-   "title": "Zwijnenbestijger",
-   "type": "ep",
-   "country": "NL",
-   "date": "2026-12-25",
-   "date_text": "25 dec 2026",
+   "id": "mortal-one-with-the-abyss-above",
+   "band": "Mortal",
+   "title": "One With the Abyss Above",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-29",
+   "date_text": "29 dec 2026",
    "status": "upcoming",
    "genre": "Black metal",
-   "label": "Swarte Yssel Records",
-   "note": "Tweede EP van het Zwolse duo; zes nummers; tweede single 'Tunnelboor' is op 4 dec uitgekomen.",
-   "source_url": "https://kronosmortusnews.com/2026/11/15/weerzin-zwijnenbestijger-new-ep-single-2026/",
-   "cover_url": "https://f4.bcbits.com/img/a4001040120_10.jpg",
-   "bandcamp_url": "https://weerzin.bandcamp.com/album/zwijnenbestijger"
+   "label": "Darkwoods",
+   "note": "Tweede album van het project van de Duitse muzikant Void.",
+   "source_url": "https://www.nocleansinging.com/2026/12/23/an-ncs-premiere-mortal-emptiness-of-a-starlit-night/",
+   "bandcamp_url": "https://withinthedarkwoods.bandcamp.com/album/one-with-the-abyss-above",
+   "cover_url": "https://f4.bcbits.com/img/a4012139061_5.jpg"
   },
   {
    "id": "callejon-das-herz-ist-schwer",
@@ -33,6 +33,20 @@
    "cover_url": "https://www.cd-lexikon.de/0000/2027/27callejon.jpg"
   },
   {
+   "id": "duisternis-outsider",
+   "band": "Duisternis",
+   "title": "Outsider",
+   "type": "ep",
+   "country": "GB",
+   "date": "2027-01-01",
+   "date_text": "1 jan 2027",
+   "status": "upcoming",
+   "genre": "Black metal",
+   "label": "Independent",
+   "note": "EP van het eenmansproject uit Glasgow.",
+   "source_url": "https://www.metal-collision.com/releases/duisternis-outsider/"
+  },
+  {
    "id": "hauntshade-dust",
    "band": "Hauntshade",
    "title": "Dust",
@@ -45,6 +59,36 @@
    "label": "Eigen beheer",
    "note": "Vijf nummers; grensgeval, band schuift op van metalcore/nu-metal naar doom.",
    "source_url": "https://blog.hauntshademusic.nl/2026/11/25/new-ep-dust-jan-1-2027/"
+  },
+  {
+   "id": "uzlaga-ultramarine",
+   "band": "Uzlaga",
+   "title": "Ultramarine",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-01-01",
+   "date_text": "1 jan 2027",
+   "status": "upcoming",
+   "genre": "Black metal",
+   "label": "Independent",
+   "note": "Album van de Britse band uit Bristol.",
+   "source_url": "https://www.metal-collision.com/releases/uzlaga-ultramarine/",
+   "bandcamp_url": "https://uzlaga.bandcamp.com/album/ultramarine",
+   "cover_url": "https://f4.bcbits.com/img/a3438097134_5.jpg"
+  },
+  {
+   "id": "project-helix-new-work-order",
+   "band": "Project Helix",
+   "title": "New Work Order",
+   "type": "single",
+   "country": "DE",
+   "date": "2027-01-02",
+   "date_text": "2 jan 2027",
+   "status": "upcoming",
+   "genre": "Metalcore",
+   "label": null,
+   "note": "Videosingle als voorbode van het album Click OK to Terminate.",
+   "source_url": "https://vampster.com/news/project-helix-drittes-album-click-ok-to-terminate-im-januar/"
   },
   {
    "id": "a-life-divided-the-closing",
@@ -60,6 +104,20 @@
    "note": "Zevende studioalbum (elf nummers) van de Beierse dark/alternative-metalband, voor het eerst op eigen label.",
    "source_url": "https://time-for-metal.eu/a-life-divided-kuendigen-neues-album-the-closing-fuer-den-08-01-2027-an/",
    "cover_url": "https://time-for-metal.eu/wp-content/uploads/2026/11/A-Life-Divided-The-Closing-Cover.jpg"
+  },
+  {
+   "id": "project-helix-click-ok-to-terminate",
+   "band": "Project Helix",
+   "title": "Click OK to Terminate",
+   "type": "album",
+   "country": "DE",
+   "date": "2027-01-08",
+   "date_text": "8 jan 2027",
+   "status": "upcoming",
+   "genre": "Metalcore",
+   "label": null,
+   "note": "Derde album van de Stuttgartse metalcoreband.",
+   "source_url": "https://vampster.com/news/project-helix-drittes-album-click-ok-to-terminate-im-januar/"
   },
   {
    "id": "spartan-lysander",
@@ -103,7 +161,8 @@
    "label": "Into Endless Chaos Records",
    "note": "Tweede album van het Nederlandse soloproject van R.v.R.; pre-order via Bandcamp.",
    "source_url": "https://toorvond-iec.bandcamp.com/album/horizon",
-   "bandcamp_url": "https://toorvond-iec.bandcamp.com/album/horizon"
+   "bandcamp_url": "https://toorvond-iec.bandcamp.com/album/horizon",
+   "cover_url": "https://f4.bcbits.com/img/a3315398686_5.jpg"
   },
   {
    "id": "blacktoothed-feral-bloom",
@@ -135,6 +194,20 @@
    "source_url": "https://kronosmortusnews.com/2026/10/27/carnal-ghoul-back-to-decay-feed-the-vault/",
    "bandcamp_url": "https://testimonyrecords.bandcamp.com/album/feed-the-vault",
    "cover_url": "https://f4.bcbits.com/img/a4165623071_5.jpg"
+  },
+  {
+   "id": "enemy-inside-rip",
+   "band": "Enemy Inside",
+   "title": "R.I.P.",
+   "type": "album",
+   "country": "DE",
+   "date": "2027-01-15",
+   "date_text": "15 jan 2027",
+   "status": "upcoming",
+   "genre": "Metalcore",
+   "label": "Reigning Phoenix Music",
+   "note": "Vierde album van de band uit Aschaffenburg.",
+   "source_url": "https://rockid.org/2026/11/02/enemy-inside-r-i-p-2027/"
   },
   {
    "id": "floor-jansen-hytress",
@@ -181,6 +254,20 @@
    "source_url": "https://frontview-magazine.be/en/article/pyogenesis-will-release-their-new-studio-album-adolescence"
   },
   {
+   "id": "celestial-sanctuary-cradle-of-the-rotten",
+   "band": "Celestial Sanctuary",
+   "title": "Cradle of the Rotten, Shrine to Those Most Foul",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-01-22",
+   "date_text": "22 jan 2027",
+   "status": "upcoming",
+   "genre": "Death metal",
+   "label": "Metal Blade Records",
+   "note": "Metal Blade-debuut van de band uit Bury St. Edmunds.",
+   "source_url": "https://chaoszine.net/celestial-sanctuary-to-release-cradle-of-the-rotten-shrine-to-those-most-foul-full-length/"
+  },
+  {
    "id": "goeltzsch-possessed-by-evil",
    "band": "Goeltzsch",
    "title": "Possessed by Evil",
@@ -211,20 +298,6 @@
    "cover_url": "https://vampster.com/wp-content/uploads/Powergame-Resurrection-Of-The-Beast-Cover.jpg"
   },
   {
-   "id": "torn-from-oblivion-a-memory-lost",
-   "band": "Torn From Oblivion",
-   "title": "A Memory, Lost",
-   "type": "ep",
-   "country": "NL",
-   "date": "2027-01-22",
-   "date_text": "22 jan 2027",
-   "status": "upcoming",
-   "genre": "Metalcore, Deathcore",
-   "label": "Prime Collective",
-   "note": "Vijf nummers; 'Icarus' is al als single uit. Band uit Eindhoven.",
-   "source_url": "https://www.rockfreaks.net/news/58951"
-  },
-  {
    "id": "saxon-gods-of-thunder",
    "band": "Saxon",
    "title": "Gods Of Thunder",
@@ -237,6 +310,20 @@
    "label": "Silver Lining Music",
    "note": "25e studioalbum van de NWOBHM-legendes uit Barnsley; titelsong over Keltische mythologie, gemixt door Andy Sneap.",
    "source_url": "https://blabbermouth.net/news/saxon-announces-25th-studio-album-gods-of-thunder-shares-title-track"
+  },
+  {
+   "id": "torn-from-oblivion-a-memory-lost",
+   "band": "Torn From Oblivion",
+   "title": "A Memory, Lost",
+   "type": "ep",
+   "country": "NL",
+   "date": "2027-01-22",
+   "date_text": "22 jan 2027",
+   "status": "upcoming",
+   "genre": "Metalcore, Deathcore",
+   "label": "Prime Collective",
+   "note": "Vijf nummers; 'Icarus' is al als single uit. Band uit Eindhoven.",
+   "source_url": "https://www.rockfreaks.net/news/58951"
   },
   {
    "id": "grin-fuller",
@@ -255,6 +342,22 @@
    "cover_url": "https://f4.bcbits.com/img/a3424215776_5.jpg"
   },
   {
+   "id": "iron-altar-from-the-bones-of-the-earth",
+   "band": "Iron Altar",
+   "title": "From The Bones Of The Earth",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-01-29",
+   "date_text": "29 jan 2027",
+   "status": "upcoming",
+   "genre": "Death metal, Hardcore",
+   "label": "Road To Masochist",
+   "note": "Derde album van het Edinburghse vijftal; mix van death metal, sludge en metallic hardcore, opgenomen bij Joe Clayton (No Studio, Manchester).",
+   "source_url": "https://metalkaoz.com/metal-news/33145-iron-altar-streaming-psychosis-single",
+   "bandcamp_url": "https://ironaltar.bandcamp.com/album/from-the-bones-of-the-earth",
+   "cover_url": "https://f4.bcbits.com/img/a3363893551_10.jpg"
+  },
+  {
    "id": "iron-mask-crimson-prophecy",
    "band": "Iron Mask",
    "title": "Crimson Prophecy",
@@ -268,6 +371,34 @@
    "note": "Nieuw album van de Brusselse powermetalband; de single 'No Greener Lands' is al uit.",
    "source_url": "https://x.com/FrontiersMusic1/status/2117290437169861070",
    "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/e9/72/b9e972c4-aba7-2736-257b-9205fa34fe14/711641040460.jpg/600x600bb.jpg"
+  },
+  {
+   "id": "lucifuge-under-wheels-of-sacrilege",
+   "band": "Lucifuge",
+   "title": "Under Wheels of Sacrilege",
+   "type": "album",
+   "country": "DE",
+   "date": "2027-01-29",
+   "date_text": "29 jan 2027",
+   "status": "upcoming",
+   "genre": "Thrash metal, Black metal",
+   "label": "Dying Victims Productions",
+   "note": "Zevende album van de Duitse blackened speedmetalband.",
+   "source_url": "https://kronosmortusnews.com/2026/12/01/lucifuge-sovereignty-of-the-flesh/"
+  },
+  {
+   "id": "memoriam-endgame",
+   "band": "Memoriam",
+   "title": "Endgame",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-01-29",
+   "date_text": "29 jan 2027",
+   "status": "upcoming",
+   "genre": "Death metal",
+   "label": "Reaper Entertainment",
+   "note": "Zesde en laatste album van de Birminghamse deathmetalband met ex-Bolt Thrower-zanger Karl Willetts; derde single 'March Of Time' kwam uit op 19 dec.",
+   "source_url": "https://blabbermouth.net/news/memoriam-featuring-former-members-bolt-thrower-and-cerebral-fix-to-release-final-album-endgame"
   },
   {
    "id": "mpak-fear-will-conquer-us-all",
@@ -302,34 +433,46 @@
    "bandcamp_url": "https://wyattdoom.bandcamp.com/album/armour-of-surrender"
   },
   {
-   "id": "memoriam-endgame",
-   "band": "Memoriam",
-   "title": "Endgame",
+   "id": "pteroglyph-suffer",
+   "band": "Pteroglyph",
+   "title": "Suffer",
    "type": "album",
    "country": "GB",
    "date": "2027-01-29",
    "date_text": "29 jan 2027",
    "status": "upcoming",
-   "genre": "Death metal",
-   "label": "Reaper Entertainment",
-   "note": "Zesde en laatste album van de Birminghamse deathmetalband met ex-Bolt Thrower-zanger Karl Willetts; derde single 'March Of Time' kwam uit op 19 dec.",
-   "source_url": "https://blabbermouth.net/news/memoriam-featuring-former-members-bolt-thrower-and-cerebral-fix-to-release-final-album-endgame"
+   "genre": "Progressive metal, Death metal",
+   "label": "Independent",
+   "note": "Album van de progressive melodic deathmetalband uit Leeds.",
+   "source_url": "https://distortedsoundmag.com/pteroglyph-announce-new-album-suffer/"
   },
   {
-   "id": "iron-altar-from-the-bones-of-the-earth",
-   "band": "Iron Altar",
-   "title": "From The Bones Of The Earth",
+   "id": "suidakra-dawnbringer",
+   "band": "SuidAkrA",
+   "title": "Dawnbringer",
    "type": "album",
-   "country": "GB",
+   "country": "DE",
    "date": "2027-01-29",
    "date_text": "29 jan 2027",
    "status": "upcoming",
-   "genre": "Death metal, Hardcore",
-   "label": "Road To Masochist",
-   "note": "Derde album van het Edinburghse vijftal; mix van death metal, sludge en metallic hardcore, opgenomen bij Joe Clayton (No Studio, Manchester).",
-   "source_url": "https://metalkaoz.com/metal-news/33145-iron-altar-streaming-psychosis-single",
-   "bandcamp_url": "https://ironaltar.bandcamp.com/album/from-the-bones-of-the-earth",
-   "cover_url": "https://f4.bcbits.com/img/a3363893551_10.jpg"
+   "genre": "Death metal, Folk metal",
+   "label": "Massacre Records",
+   "note": "Zestiende studioalbum.",
+   "source_url": "https://www.suidakra.com/"
+  },
+  {
+   "id": "the-great-sea-silent-feeble-cries",
+   "band": "The Great Sea",
+   "title": "Silent Feeble Cries",
+   "type": "album",
+   "country": "DE",
+   "date": "2027-01-29",
+   "date_text": "29 jan 2027",
+   "status": "upcoming",
+   "genre": "Black metal",
+   "label": "AOP Records",
+   "note": "Tweede album van de blackmetalband uit Noordrijn-Westfalen.",
+   "source_url": "https://www.rockfreaks.net/news/59227"
   },
   {
    "id": "charlotte-wessels-the-obsession-mute-swan-empire",
@@ -364,6 +507,20 @@
    "bandcamp_url": "https://blodzallog.bandcamp.com/album/death-of-light-and-the-flame-of-death"
   },
   {
+   "id": "sun-after-dark-der-soldat-der-tod",
+   "band": "Sun After Dark",
+   "title": "Der Soldat & Der Tod",
+   "type": "album",
+   "country": "DE",
+   "date": "2027-02-12",
+   "date_text": "12 feb 2027",
+   "status": "upcoming",
+   "genre": "Black metal",
+   "label": "Hammerheart Records",
+   "note": "Album van muzikanten uit Lunar Aurora en Empyrium.",
+   "source_url": "https://kronosmortusnews.com/2026/12/01/sun-after-dark-der-soldat-und-der-tod/"
+  },
+  {
    "id": "atomwinter-terror-testament",
    "band": "Atomwinter",
    "title": "Terror Testament",
@@ -392,6 +549,22 @@
    "source_url": "https://evilinvaders.bandcamp.com/album/weaponized-chaos",
    "cover_url": "https://f4.bcbits.com/img/a2605315316_5.jpg",
    "bandcamp_url": "https://evilinvaders.bandcamp.com/album/weaponized-chaos"
+  },
+  {
+   "id": "helgrind-shadows-of-souls",
+   "band": "Helgrind",
+   "title": "Shadows of Souls",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-02-19",
+   "date_text": "19 feb 2027",
+   "status": "upcoming",
+   "genre": "Thrash metal",
+   "label": "Time To Kill Records",
+   "note": "Vijfde album van de Britse thrashmetalband uit Londen.",
+   "source_url": "https://kronosmortusnews.com/2026/12/15/helgrind-3-to-15-shadows-of-souls",
+   "bandcamp_url": "https://helgrinduk.bandcamp.com/album/shadows-of-souls",
+   "cover_url": "https://f4.bcbits.com/img/a3326630569_5.jpg"
   },
   {
    "id": "sagenbringer-seensucht",
@@ -436,6 +609,20 @@
    "source_url": "https://www.rockhard.de/news/league-of-distortion-sick-of-bullshit-album-angekuendigt"
   },
   {
+   "id": "green-crow-collective-lobotomie-album",
+   "band": "Green Crow Collective",
+   "title": "Lobotomie",
+   "type": "album",
+   "country": "BE",
+   "date": "2027-03-04",
+   "date_text": "4 mrt 2027",
+   "status": "upcoming",
+   "genre": "Hardcore punk",
+   "label": null,
+   "note": "Album, titeltrack eerder als single uitgebracht. Release gepland op 4 maart 2027.",
+   "source_url": "https://snoozecontrol.be/nieuws/15141/"
+  },
+  {
    "id": "inferum-adversity",
    "band": "Inferum",
    "title": "Adversity",
@@ -463,6 +650,20 @@
    "note": "EP van drie nummers en eerste release op Nuclear Blast; begin van een groter multimediaproject. Single 'Crucible' is al uit.",
    "source_url": "https://www.kerrang.com/tesseract-announce-new-ep-arc-one-obscura-and-unveil-single-crucible",
    "cover_url": "https://i.scdn.co/image/ab67616d00001e02e80d5e55a1897475ebebfaef"
+  },
+  {
+   "id": "vorga-the-descent",
+   "band": "Vorga",
+   "title": "The Descent",
+   "type": "album",
+   "country": "DE",
+   "date": "2027-03-05",
+   "date_text": "5 mrt 2027",
+   "status": "upcoming",
+   "genre": "Black metal",
+   "label": "AOP Records",
+   "note": "Derde album van de atmospheric-blackmetalband uit Karlsruhe.",
+   "source_url": "https://www.grimmgent.com/vorga-set-release-date-for-new-album-the-descent-and-reveal-first-video-single-prophet-and-loss/"
   },
   {
    "id": "bruce-dickinson-psychogod",
@@ -493,6 +694,35 @@
    "note": "Achtste album en eerste sinds 2021 van de Welshe band; geproduceerd door Carl Bown.",
    "source_url": "https://live-metal.com/2026/09/24/bullet-for-my-valentine-to-release-eighth-album-social-apocalypse-on-march-19-2027/",
    "cover_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a8c1a0af5ce296e9ea9e74b7"
+  },
+  {
+   "id": "dragonforce-dragonforce",
+   "band": "DragonForce",
+   "title": "DragonForce",
+   "type": "album",
+   "country": "GB",
+   "date": "2027-03-19",
+   "date_text": "19 mrt 2027",
+   "status": "upcoming",
+   "genre": "Power metal",
+   "label": "Napalm Records",
+   "note": "Tiende studioalbum, eerste titelloze plaat.",
+   "source_url": "https://dragonforce.com/2026/09/22/new-studio-album-dragonforce-out-march-19-2027/",
+   "cover_url": "https://dragonforce.com/wp-content/uploads/2026/09/2026_DRAGONFORCE_Riddick_Cover_Black_01-Medium.webp"
+  },
+  {
+   "id": "robse-zuruck-nach-nordheim",
+   "band": "Robse",
+   "title": "Zurück nach Nordheim",
+   "type": "album",
+   "country": "DE",
+   "date": "2027-04-02",
+   "date_text": "2 apr 2027",
+   "status": "upcoming",
+   "genre": "Death metal, Folk metal",
+   "label": "Reaper Entertainment",
+   "note": "Komend studioalbum; eerste single Here We Go And Rise Again.",
+   "source_url": "https://www.metal.de/news/robse-veroeffentlichen-erste-single-here-we-go-and-rise-again-646248/"
   },
   {
    "id": "delain-lyra",
@@ -609,6 +839,37 @@
    "source_url": "https://blabbermouth.net/news/within-temptation-releases-brand-new-single-through-fire-ashes-featuring-dutch-singer-s10"
   },
   {
+   "id": "a-somber-funeral-may-the-sky-be-the-limit",
+   "band": "A Somber Funeral",
+   "title": "May the Sky Be the Limit",
+   "type": "ep",
+   "country": "DE",
+   "date": "2026-12-25",
+   "date_text": "25 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Independent",
+   "note": "EP van het Duitse atmospheric post-blackmetalproject.",
+   "source_url": "https://www.metal-collision.com/releases/a-somber-funeral-may-the-sky-be-the-limit/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/12/A-Somber-Funeral.jpg"
+  },
+  {
+   "id": "weerzin-zwijnenbestijger",
+   "band": "Weerzin",
+   "title": "Zwijnenbestijger",
+   "type": "ep",
+   "country": "NL",
+   "date": "2026-12-25",
+   "date_text": "25 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Swarte Yssel Records",
+   "note": "Tweede EP van het Zwolse duo; zes nummers; tweede single 'Tunnelboor' is op 4 dec uitgekomen.",
+   "source_url": "https://kronosmortusnews.com/2026/11/15/weerzin-zwijnenbestijger-new-ep-single-2026/",
+   "cover_url": "https://f4.bcbits.com/img/a4001040120_10.jpg",
+   "bandcamp_url": "https://weerzin.bandcamp.com/album/zwijnenbestijger"
+  },
+  {
    "id": "gallows-chaos-rot",
    "band": "Gallows",
    "title": "CHAOS / ROT",
@@ -623,6 +884,52 @@
    "source_url": "https://1073wsjy.com/2026/12/22/gallows-reunite-with-frank-carter-and-release-two-new-singles/"
   },
   {
+   "id": "nebelreisen-gewaltmarsch",
+   "band": "Nebelreißen",
+   "title": "Gewaltmarsch",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-21",
+   "date_text": "21 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Independent",
+   "note": "Album van de Duitse blackmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/nebelreisen-gewaltmarsch/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/12/Nebelreisen.jpg"
+  },
+  {
+   "id": "bloody-invasion-schattenmemoiren",
+   "band": "Bloody Invasion",
+   "title": "Schattenmemoiren",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-19",
+   "date_text": "19 dec 2026",
+   "status": "released",
+   "genre": "Death metal",
+   "label": "Kernkraftritter Records",
+   "note": "Album van de Duitse deathmetalband uit Neuruppin.",
+   "source_url": "https://www.metal-collision.com/releases/bloody-invasion-schattenmemoiren/",
+   "bandcamp_url": "https://bloodyinvasion1.bandcamp.com/album/schattenmemoiren-4",
+   "cover_url": "https://f4.bcbits.com/img/a3571704388_5.jpg"
+  },
+  {
+   "id": "granitader-zwischen-natur-und-mensch",
+   "band": "Granitader",
+   "title": "Zwischen Natur und Mensch",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-19",
+   "date_text": "19 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Purity Through Fire",
+   "note": "Tweede album van de Duitse blackmetalband uit het Ertsgebergte.",
+   "source_url": "https://www.metal-collision.com/releases/granitader-zwischen-natur-und-mensch/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/12/Granitader-scaled.jpg"
+  },
+  {
    "id": "memoriam-march-of-time",
    "band": "Memoriam",
    "title": "March Of Time",
@@ -635,6 +942,21 @@
    "label": "Reaper Entertainment",
    "note": "Derde single van het laatste album 'Endgame' (29 jan 2027).",
    "source_url": "https://distortedsoundmag.com/memoriam-release-new-song-march-of-time/"
+  },
+  {
+   "id": "purus-tempus-puritatis",
+   "band": "Purus",
+   "title": "Tempus Puritatis",
+   "type": "ep",
+   "country": "DE",
+   "date": "2026-12-19",
+   "date_text": "19 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Purity Through Fire / Astral Nightmare Records",
+   "note": "Debuut-mini-album.",
+   "source_url": "https://www.metal-collision.com/releases/purus-tempus-puritatis/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/12/Purus.jpg"
   },
   {
    "id": "acid-attack-aftermath",
@@ -682,7 +1004,8 @@
    "note": "EP van de Friese blackmetalband uit Dokkum, vier nummers.",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek512026",
    "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b6ebb7c071f7268cb14584ca",
-   "spotify_url": "https://open.spotify.com/album/6IYcJLGLBczRycdDX3Seuq"
+   "spotify_url": "https://open.spotify.com/album/6IYcJLGLBczRycdDX3Seuq",
+   "bandcamp_url": "https://drovich.bandcamp.com/album/ferlern-oan-de-wyn"
   },
   {
    "id": "knife-into-your-nightmare",
@@ -729,6 +1052,21 @@
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek512026",
    "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a588909510f7f719de84eed1",
    "spotify_url": "https://open.spotify.com/album/7JMdu610um4Qh9LsjVenXB"
+  },
+  {
+   "id": "skxm-empire-of-ashes",
+   "band": "SKXM",
+   "title": "Empire Of Ashes",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-18",
+   "date_text": "18 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Independent",
+   "note": "Album, black metal/punk uit Duitsland.",
+   "source_url": "https://www.metal-collision.com/releases/skxm-empire-of-ashes/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/12/SKXM.png"
   },
   {
    "id": "queen-of-spades-what-remains",
@@ -807,7 +1145,8 @@
    "note": "EP van de metalcoreband uit Haarlem, vier nummers; compleet met de laatste single 'Pieces'.",
    "source_url": "https://metalfrom.nl/blog/news/releaseradarweek512026",
    "cover_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cb9e8306d311e5b0c11923ee",
-   "spotify_url": "https://open.spotify.com/album/3cX8rciBiMBtDohXqMUvKX"
+   "spotify_url": "https://open.spotify.com/album/3cX8rciBiMBtDohXqMUvKX",
+   "bandcamp_url": "https://loyaltyendshere.bandcamp.com/album/the-house-that-swallows-hope"
   },
   {
    "id": "iron-altar-psychosis",
@@ -824,6 +1163,21 @@
    "source_url": "https://www.decibelmagazine.com/2026/12/14/track-premiere-iron-altar-psychosis/",
    "bandcamp_url": "https://ironaltar.bandcamp.com/track/psychosis",
    "cover_url": "https://f4.bcbits.com/img/a3363893551_10.jpg"
+  },
+  {
+   "id": "angles-morts-piece-of-me",
+   "band": "Angles Morts",
+   "title": "Piece of Me",
+   "type": "ep",
+   "country": "NL",
+   "date": "2026-12-11",
+   "date_text": "11 dec 2026",
+   "status": "released",
+   "genre": "Death metal",
+   "label": "Independent",
+   "note": "EP van de Rotterdamse hardcore/deathmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/angles-morts-piece-of-me/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/12/Angles-Morts.jpg"
   },
   {
    "id": "arising-rebellion-head-of-the-snake",
@@ -890,6 +1244,22 @@
    "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f66a8bdd7e5f42e5685d5bbf"
   },
   {
+   "id": "helve-within-the-earth",
+   "band": "Helve",
+   "title": "Within the Earth",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-11",
+   "date_text": "11 dec 2026",
+   "status": "released",
+   "genre": "Doom metal",
+   "label": "Ripcord Records",
+   "note": "Album van de Britse sludge/post-metalband; genre gezet op Doom metal.",
+   "source_url": "https://www.metal-collision.com/releases/helve-within-the-earth/",
+   "bandcamp_url": "https://ripcordrecords.bandcamp.com/album/within-the-earth-2",
+   "cover_url": "https://f4.bcbits.com/img/a3749624126_5.jpg"
+  },
+  {
    "id": "oltas-silhouettes",
    "band": "OLTAS",
    "title": "Silhouettes",
@@ -923,6 +1293,21 @@
    "bandcamp_url": "https://delain.bandcamp.com/track/forsaken-flame"
   },
   {
+   "id": "delirious-the-uninvited",
+   "band": "Delirious",
+   "title": "The Uninvited",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-06",
+   "date_text": "6 dec 2026",
+   "status": "released",
+   "genre": "Thrash metal",
+   "label": "Iron Shield Records",
+   "note": "Album van de Duitse thrashmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/delirious-the-uninvited/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/Delirious.jpg"
+  },
+  {
    "id": "nameless-order-bloodthirst-live",
    "band": "Nameless Order",
    "title": "Bloodthirst (live)",
@@ -952,7 +1337,8 @@
    "note": "Debuutalbum van de Zwolse band; releaseshow op 4 dec in Hedon, Zwolle.",
    "source_url": "https://www.2destroy.com/event/album-releaseshow-the-weight-of-desolation/",
    "cover_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f4f3b60102e0ba686b8568f9",
-   "spotify_url": "https://open.spotify.com/album/7zWvAB3N2jXAS5vW736d8I"
+   "spotify_url": "https://open.spotify.com/album/7zWvAB3N2jXAS5vW736d8I",
+   "bandcamp_url": "https://2destroy.bandcamp.com/album/the-weight-of-desolation"
   },
   {
    "id": "amenra-wil-niet-dat-je-weggaat",
@@ -969,6 +1355,36 @@
    "source_url": "https://www.newsy-today.com/amenra-releases-studio-cover-of-clouseau-hit-wil-niet-dat-je-weggaat/",
    "cover_url": "https://f4.bcbits.com/img/a2037712422_10.jpg",
    "bandcamp_url": "https://amenra.bandcamp.com/track/amenra-dont-want-you-to-go-written-by-clouseau"
+  },
+  {
+   "id": "apallic-echoes-of-extinction",
+   "band": "Apallic",
+   "title": "Echoes of Extinction",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Death metal, Progressive metal",
+   "label": "Kernkraftritter",
+   "note": "Album van de Duitse progressive/melodic deathmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/apallic-echoes-of-extinction/",
+   "bandcamp_url": "https://apallic.bandcamp.com/album/echoes-of-extinction",
+   "cover_url": "https://f4.bcbits.com/img/a1753204169_5.jpg"
+  },
+  {
+   "id": "beltez-beltez",
+   "band": "Beltez",
+   "title": "Beltez",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Vendetta",
+   "note": "Vijfde album van het Duitse blackmetalcollectief.",
+   "source_url": "https://www.metal-collision.com/releases/beltez-beltez/"
   },
   {
    "id": "curselifter-beyond-repair",
@@ -1003,6 +1419,21 @@
    "cover_url": "https://www.metal.de/images/2026/07/16/fb-624805-end-of-green-ashes-gold.jpg"
   },
   {
+   "id": "fomhar-autumns-sorrow",
+   "band": "Fomhar",
+   "title": "Autumn’s Sorrow",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Independent",
+   "note": "Debuutalbum van de Schotse atmospheric-blackmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/fomhar-autumns-sorrow/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/Fomhar.jpg"
+  },
+  {
    "id": "gazzoleen-blnt",
    "band": "Gazzoleen",
    "title": "BLNT",
@@ -1020,6 +1451,21 @@
    "bandcamp_url": "https://gazzoleen.bandcamp.com/track/blnt"
   },
   {
+   "id": "grunk-ctrl-alt-blstbt",
+   "band": "Grunk",
+   "title": "Ctrl Alt Blstbt",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Grindcore",
+   "label": "Independent",
+   "note": "Album van de Britse grindcoreband uit Rugby.",
+   "source_url": "https://www.metal-collision.com/releases/grunk-ctrl-alt-blstbt/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/GRUNK.jpg"
+  },
+  {
    "id": "humankind-perfect-world",
    "band": "HumanKind",
    "title": "Perfect World",
@@ -1033,6 +1479,101 @@
    "note": "Tweede album van de Duitse metalcoreband, geproduceerd door Christoph Wieczorek (Annisokay).",
    "source_url": "https://www.hellfire-magazin.de/humankind-perfect-world/",
    "cover_url": "https://www.hellfire-magazin.de/wp-content/uploads/2026/12/cover-HUMANKIND-Perfect-World.jpg"
+  },
+  {
+   "id": "infernalien-eschatology-of-abduction",
+   "band": "Infernalien",
+   "title": "Eschatology of Abduction",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Black metal, Death metal",
+   "label": "Masked Dead Records",
+   "note": "Album van de Britse death/blackmetalband uit de omgeving van Londen.",
+   "source_url": "https://www.metal-collision.com/releases/infernalien-eschatology-of-abduction/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/Infernalien.jpg"
+  },
+  {
+   "id": "ishtar-terra-my-wounds-existed-before-me",
+   "band": "Ishtar Terra",
+   "title": "My Wounds Existed Before Me",
+   "type": "ep",
+   "country": "GB",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Death metal, Thrash metal",
+   "label": "Independent",
+   "note": "Tweede EP van de Londense band Ishtar Terra.",
+   "source_url": "https://www.metal-collision.com/releases/ishtar-terra-my-wounds-existed-before-me/",
+   "bandcamp_url": "https://ishtarterra3.bandcamp.com/album/my-wounds-existed-before-me",
+   "cover_url": "https://f4.bcbits.com/img/a3784466749_5.jpg"
+  },
+  {
+   "id": "necronautical-the-second-death",
+   "band": "Necronautical",
+   "title": "The Second Death",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Vendetta Records",
+   "note": "Album van de Britse blackmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/necronautical-the-second-death/",
+   "bandcamp_url": "https://vendetta-records.bandcamp.com/album/the-second-death",
+   "cover_url": "https://f4.bcbits.com/img/a1655966860_5.jpg"
+  },
+  {
+   "id": "omnikoloss-quantum-fleshdrive",
+   "band": "Omnikoloss",
+   "title": "Quantum Fleshdrive",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Unholy Conspiracy Deathwork",
+   "note": "Album van de Duitse industrial-blackmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/omnikoloss-quantum-fleshdrive/",
+   "bandcamp_url": "https://omnikoloss.bandcamp.com/album/quantum-fleshdrive",
+   "cover_url": "https://f4.bcbits.com/img/a3615038289_5.jpg"
+  },
+  {
+   "id": "ruadh-rising",
+   "band": "Ruadh",
+   "title": "Rising",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Black metal, Folk metal",
+   "label": "Northern Silence Productions",
+   "note": "Album van het Schotse atmospheric-blackmetalproject uit Glasgow.",
+   "source_url": "https://www.metal-collision.com/releases/ruadh-rising/",
+   "bandcamp_url": "https://ruadh.bandcamp.com/album/rising",
+   "cover_url": "https://f4.bcbits.com/img/a4246900662_5.jpg"
+  },
+  {
+   "id": "saarkoth-terra-mortua",
+   "band": "Saarkoth",
+   "title": "Terra Mortua",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Independent",
+   "note": "Album van de Britse blackmetalband uit Staffordshire.",
+   "source_url": "https://www.metal-collision.com/releases/saarkoth-terra-mortua/",
+   "bandcamp_url": "https://saarkothofficial.bandcamp.com/album/terra-mortua",
+   "cover_url": "https://f4.bcbits.com/img/a0895069728_5.jpg"
   },
   {
    "id": "seers-fire-fates-of-gielinor",
@@ -1065,6 +1606,53 @@
    "source_url": "https://metalbite.com/album/63913/statechaos-the-reckoning",
    "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/State-Chaos.jpg",
    "spotify_url": "https://open.spotify.com/album/5BApmzG7dVs1FzMVgn4OwX"
+  },
+  {
+   "id": "strength-schwarzes-herz",
+   "band": "Strength",
+   "title": "Schwarzes Herz",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Hardcore",
+   "label": "Dead Serious",
+   "note": "Studioalbum van de Duitse hardcoreband.",
+   "source_url": "https://www.metal-collision.com/releases/strength-schwarzes-herz/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/Strength.jpg"
+  },
+  {
+   "id": "the-death-of-money-heads-of-the-valleys",
+   "band": "The Death of Money",
+   "title": "Heads of the Valleys",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Doom metal",
+   "label": "Suntreader",
+   "note": "Album van de Welshe doom/sludgeband.",
+   "source_url": "https://www.metal-collision.com/releases/the-death-of-money-heads-of-the-valleys/",
+   "bandcamp_url": "https://thedeathofmoney.bandcamp.com/album/heads-of-the-valleys",
+   "cover_url": "https://f4.bcbits.com/img/a1241191699_5.jpg"
+  },
+  {
+   "id": "xeelee-consilience",
+   "band": "Xeelee",
+   "title": "Consilience",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-04",
+   "date_text": "4 dec 2026",
+   "status": "released",
+   "genre": "Progressive metal",
+   "label": "Independent",
+   "note": "Debuutalbum van het Britse progduo Xeelee.",
+   "source_url": "https://www.metal-collision.com/releases/xeelee-consilience/",
+   "bandcamp_url": "https://xeeleemusic.bandcamp.com/album/consilience",
+   "cover_url": "https://f4.bcbits.com/img/a1221391117_5.jpg"
   },
   {
    "id": "charlotte-wessels-the-obsession-weeping-madonna",
@@ -1134,6 +1722,22 @@
    "bandcamp_url": "https://stringentofficial.bandcamp.com/track/kill-me"
   },
   {
+   "id": "arsen-weight-of-the-silent-machine",
+   "band": "Arsen",
+   "title": "Weight of the Silent Machine",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-12-01",
+   "date_text": "1 dec 2026",
+   "status": "released",
+   "genre": "Doom metal",
+   "label": "Independent",
+   "note": "Tweede album van de Stuttgartse sludge/doomband.",
+   "source_url": "https://www.metal-collision.com/releases/arsen-weight-of-the-silent-machine/",
+   "bandcamp_url": "https://arsen666.bandcamp.com/album/weight-of-the-silent-machine",
+   "cover_url": "https://f4.bcbits.com/img/a3474317515_5.jpg"
+  },
+  {
    "id": "green-crow-collective-lobotomie",
    "band": "Green Crow Collective",
    "title": "Lobotomie",
@@ -1148,6 +1752,36 @@
    "source_url": "https://luminousdash.be/singles/green-crow-collective-lobotomie/",
    "cover_url": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02532d2218879e497703678b5a",
    "spotify_url": "https://open.spotify.com/album/0fYSa8LCNG2tDzUg4E9rIs"
+  },
+  {
+   "id": "infant-annihilator-the-somnial-plunge-into-cyclic-ebullition",
+   "band": "Infant Annihilator",
+   "title": "The Somnial Plunge into Cyclic Ebullition",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-12-01",
+   "date_text": "1 dec 2026",
+   "status": "released",
+   "genre": "Deathcore",
+   "label": "Independent",
+   "note": "Album van de deathcoreband uit Hull.",
+   "source_url": "https://www.metal-collision.com/releases/infant-annihilator-the-somnial-plunge-into-cyclic-ebullition/",
+   "cover_url": "https://i.scdn.co/image/ab67616d00001e02a452754527c475811f79ff36",
+   "spotify_url": "https://open.spotify.com/album/2Uhma4B3JEAkmwgkQmyvK1"
+  },
+  {
+   "id": "horizons-demise-calibration-protocol",
+   "band": "Horizons Demise",
+   "title": "Calibration Protocol",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-11-28",
+   "date_text": "28 nov 2026",
+   "status": "released",
+   "genre": "Metalcore",
+   "label": "Independent",
+   "note": "Album van de Britse metalcoreband.",
+   "source_url": "https://www.metal-collision.com/releases/horizons-demise-calibration-protocol/"
   },
   {
    "id": "narcolepsy-rise",
@@ -1184,6 +1818,21 @@
    "bandcamp_url": "https://oathbreakerband.bandcamp.com/album/persephone"
   },
   {
+   "id": "amputator-artillery",
+   "band": "Amputator",
+   "title": "Artillery",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Death metal, Thrash metal",
+   "label": "Independent",
+   "note": "Release van de Duitse death/thrashmetalband uit Bonn.",
+   "source_url": "https://www.metal-collision.com/releases/amputator-artillery/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/Amputator.png"
+  },
+  {
    "id": "black-powder-parlay-the-progenitor",
    "band": "Black Powder Parlay",
    "title": "The Progenitor",
@@ -1201,6 +1850,22 @@
    "bandcamp_url": "https://blackpowderparlay.bandcamp.com/track/the-progenitor"
   },
   {
+   "id": "blesser-verdant-ashes",
+   "band": "Blesser",
+   "title": "Verdant Ashes",
+   "type": "ep",
+   "country": "DE",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Independent",
+   "note": "EP van de band uit Keulen.",
+   "source_url": "https://www.metal-collision.com/releases/blesser-verdant-ashes/",
+   "bandcamp_url": "https://blessermusic.bandcamp.com/album/verdant-ashes",
+   "cover_url": "https://f4.bcbits.com/img/a2718666665_5.jpg"
+  },
+  {
    "id": "despiritualized-compassion",
    "band": "Despiritualized",
    "title": "Compassion",
@@ -1215,6 +1880,22 @@
    "source_url": "https://despiritualized.bandcamp.com/album/compassion",
    "cover_url": "https://f4.bcbits.com/img/a0281878273_10.jpg",
    "bandcamp_url": "https://despiritualized.bandcamp.com/album/compassion"
+  },
+  {
+   "id": "devastator-goathammer",
+   "band": "Devastator",
+   "title": "Goathammer",
+   "type": "ep",
+   "country": "GB",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Black metal, Thrash metal",
+   "label": "Listenable Records",
+   "note": "EP van de Britse black/thrashmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/devastator-goathammer/",
+   "bandcamp_url": "https://devastatorband.bandcamp.com/album/goathammer",
+   "cover_url": "https://f4.bcbits.com/img/a0875800255_5.jpg"
   },
   {
    "id": "eeuwig-older-than-fire-and-prayer",
@@ -1250,6 +1931,37 @@
    "spotify_url": "https://open.spotify.com/track/3p2cPsi6WGBSinaB6GZeuj"
   },
   {
+   "id": "foul-body-autopsy-between-the-worlds-we-made",
+   "band": "Foul Body Autopsy",
+   "title": "Between The Worlds We Made",
+   "type": "ep",
+   "country": "GB",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Death metal",
+   "label": "Independent",
+   "note": "EP van de Britse deathmetalband uit Leicester.",
+   "source_url": "https://www.metal-collision.com/releases/foul-body-autopsy-between-the-worlds-we-made/",
+   "bandcamp_url": "https://foulbodyautopsyofficial.bandcamp.com/album/between-the-worlds-we-made",
+   "cover_url": "https://f4.bcbits.com/img/a0279140963_5.jpg"
+  },
+  {
+   "id": "grid-theory-the-rewire",
+   "band": "Grid Theory",
+   "title": "The Rewire",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Metalcore, Nu metal",
+   "label": "Independent",
+   "note": "Album van de Duitse alternative-metal/metalcoreband.",
+   "source_url": "https://www.metal-collision.com/releases/grid-theory-the-rewire/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/Grid-Theory.jpg"
+  },
+  {
    "id": "kings-winter-the-century-of-the-self",
    "band": "Kings Winter",
    "title": "The Century Of The Self",
@@ -1267,6 +1979,37 @@
    "cover_url": "https://f4.bcbits.com/img/a1491203799_5.jpg"
   },
   {
+   "id": "mauler-matriphagy",
+   "band": "Mauler",
+   "title": "Matriphagy",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Death metal",
+   "label": "Fucking Kill Records",
+   "note": "Album van de Duitse deathmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/mauler-matriphagy/",
+   "bandcamp_url": "https://fuckingkillrecords.bandcamp.com/album/mauler-matriphagy",
+   "cover_url": "https://f4.bcbits.com/img/a0704118201_5.jpg"
+  },
+  {
+   "id": "monovoid-dissolving-the-brain",
+   "band": "Monovoid",
+   "title": "Dissolving The Brain",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Death metal",
+   "label": "Independent",
+   "note": "Album van het Britse sludge/deathmetaltrio.",
+   "source_url": "https://www.metal-collision.com/releases/monovoid-dissolving-the-brain/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/Monovoid.jpg"
+  },
+  {
    "id": "mystic-prophecy-in-metal",
    "band": "Mystic Prophecy",
    "title": "In Metal",
@@ -1280,6 +2023,22 @@
    "note": "Nieuw studioalbum van de Duitse heavy/powermetalband rond zanger R.D. Liapakis in vernieuwde bezetting.",
    "source_url": "https://www.metal.de/reviews/mystic-prophecy-in-metal-639518/",
    "cover_url": "https://www.metal.de/images/2026/10/24/fb-639519-MYSTIC_PROPHECY_in_metal.jpg"
+  },
+  {
+   "id": "oakenthrone-ad-silvam",
+   "band": "Oakenthrone",
+   "title": "Ad Silvam",
+   "type": "album",
+   "country": "GB",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Black metal",
+   "label": "Vendetta Records",
+   "note": "Album van de atmospheric-blackmetalband uit Manchester.",
+   "source_url": "https://www.metal-collision.com/releases/oakenthrone-ad-silvam/",
+   "bandcamp_url": "https://oaken-throne.bandcamp.com/album/ad-silvam",
+   "cover_url": "https://f4.bcbits.com/img/a4132261836_5.jpg"
   },
   {
    "id": "obscure-reality-desensitized",
@@ -1312,6 +2071,22 @@
    "source_url": "https://doomed-nation.com/german-death-doom-metal-veterans-ophis-return-with-new-full-length-album-encased-in-deathlike-layers-out-now-via-fda-records/",
    "bandcamp_url": "https://ophis.bandcamp.com/album/encased-in-deathlike-layers",
    "cover_url": "https://f4.bcbits.com/img/a3429345631_5.jpg"
+  },
+  {
+   "id": "sarlic-bliss-melodies-of-a-dying-dawn",
+   "band": "Sarlic Bliss",
+   "title": "Melodies of a Dying Dawn",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Doom metal, Black metal",
+   "label": "MDD Records",
+   "note": "Album van de Duitse doom/blackmetalband.",
+   "source_url": "https://www.metal-collision.com/releases/sarlic-bliss-melodies-of-a-dying-dawn/",
+   "bandcamp_url": "https://sarlicbliss.bandcamp.com/album/melodies-of-a-dying-dawn",
+   "cover_url": "https://f4.bcbits.com/img/a1634113977_5.jpg"
   },
   {
    "id": "savage-malignant-reveries",
@@ -1362,6 +2137,21 @@
    "cover_url": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2bf834893669e08e3c753ef",
    "spotify_url": "https://open.spotify.com/album/1BISgo6wZSVgwASvtIfg5u",
    "bandcamp_url": "https://spitforthemasses.bandcamp.com/album/mind-body-disconnect"
+  },
+  {
+   "id": "the-aeons-torn-void-artefakkts",
+   "band": "The Aeons Torn",
+   "title": "Void Artefakkts",
+   "type": "album",
+   "country": "DE",
+   "date": "2026-11-27",
+   "date_text": "27 nov 2026",
+   "status": "released",
+   "genre": "Black metal, Doom metal",
+   "label": "Crawling Chaos Records",
+   "note": "Album van de Duitse atmospheric black/doommetalband.",
+   "source_url": "https://www.metal-collision.com/releases/the-aeons-torn-void-artefakkts/",
+   "cover_url": "https://www.metal-collision.com/wp-content/uploads/2026/11/The-Aeons-Torn.jpg"
   },
   {
    "id": "torn-from-oblivion-icarus",
